@@ -41,7 +41,7 @@ A chip shows **Up to date**, **Syncing** or a problem, with when it last ran, **
 
 Anything that needs you appears in **To review**:
 
-- **Held changes**: an incoming change that could run a program shows **Waiting for your OK:** with the files and the sending PC. **Use their version** applies it, **Use this PC's version** refuses it. Apply it only if you made it.
+- Held changes: an incoming change that could run a program shows **Waiting for your OK:** with the files and the sending PC. **Use their version** applies it, **Use this PC's version** refuses it. Apply it only if you made it.
 - **Conflicts**: a file both PCs changed. **Use this PC's version** or **Use their version** picks one; the other stays in the sync data.
 - **Large changes**: if a batch would delete more than half of an item's files, or every file looks changed, Deck holds the whole batch (Activity shows **N failed / waiting for you**). **Apply anyway** allows that exact batch; **Cancel** leaves it. This protection is always on.
 - A session that is open on another PC (**Take over**), or a project whose folder is missing on this PC (left alone).

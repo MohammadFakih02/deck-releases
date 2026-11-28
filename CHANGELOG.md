@@ -2,7 +2,75 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.0.5 — 2026-11-28
+
+- Search: microphones, speakers, shortcuts, hotkeys and FPS drops now put the right page first.
+- Home › CPU & GPU profiles: long profile names use two lines instead of being cut off, and the Max speed / Power limit bar sits under its label with the value beside it. Gaming › Starting point is more compact. Overlay: the vendor app warning (for example HyperX NGENUITY) goes away within a few seconds after the app is closed.
+- Headset batteries: the level no longer freezes on an old value while HyperX NGENUITY (or another headset app) is open. Deck now clears every waiting message from the headset before it asks, so it always reads a fresh answer.
+- HyperX Cloud III Wireless: Deck now shows when the headset is charging. Deck asks the headset whether it is charging with each battery reading, the same question HyperX NGENUITY asks, and also follows the headset's own plug-in and unplug messages.
+- Sensors › All sensors: the table drops its small range bars (the numbers beside them already say current, lowest, average and highest), its columns are evenly spaced and the header has room on the left. The Temp, Clock and Load switch on the Cores card is a compact switch instead of a bar across the card.
+- Home › Clock: the Week/Month switch sits in the tile's title row, so the time starts right under the title.
+- Light theme: the dark theme tiles in Settings › Appearance show their names readably, and the unit after a big number (s, GB, apps, updates) is no longer washed out. Sensors: the low, average and high figures under a mini graph have space between them. Startup: the row switches keep clear of the list's edge.
+- Phone page: on a tablet or wide screen the cards sit in two columns; the download speed tile shows its unit at every width, and buttons and tiles in one row have the same height.
+- HyperX Cloud III: a button or volume event that arrives just before the battery reply no longer blanks the battery reading.
+- Lighting in the light theme: the zone chips (Board, ARGB, Memory, Mouse) are readable again, and the case picture sits on a dark stage instead of a grey box. Sensors › Alerts: a condition's value and its unit stay on one line in a narrow window.
+- HyperX Cloud III Wireless (dongle 03F0:05B7): Deck reads the headset's battery level with the same request NGENUITY uses. Whether it charges is not shown yet.
+- Razer Barracuda Pro Wireless (2.4 GHz dongle 1532:053A): Deck reads the headset's battery level and whether it charges. Each read switches the dongle into its remote mode for a moment and always switches it back; a headset that is off or out of range shows as no link.
+- Performance overlay: a new Drawn by choice picks RivaTuner or Deck's own overlay. With Deck chosen, RivaTuner is never started or hooked; if it is already running, Deck only clears its own text in it once (frame limits and the frame graph then need RivaTuner). With RivaTuner chosen, games guarded by Easy Anti-Cheat, BattlEye, FACEIT, GameGuard and a few others use Deck's own overlay by default: RivaTuner is closed politely while they run and opened again afterwards if it was running. The switch can be turned off.
+- Performance overlay: frame figures over time (average, 1% low, 0.1% low, min, max) get their own Stats row and say which figure each is; the graph line is called Frame or Graph instead of FT; core and thread tables keep their columns aligned when a core has no reading.
+- Lighting: music beat detection works at any system volume and on soft songs, and the Sensitivity slider now also sets how gentle a beat may be. The Lighting toggles share one row shape, grouped under small headings.
+- Home: the network chart no longer dips when two readers ask at once, missed samples keep the last value, and its scale stops jumping. The clock's week/month switch is one button. Blurring low-resolution game art is now a setting (Settings, Appearance) and off by default.
+- Fixed: identifying monitors works while Deck's own window covers the screen, and Deck's window no longer makes Wallpaper Engine or browsers pause as if a full-screen app were open.
+- Fixed: media controls act on the right player when the current session is also in the list.
+- Fixed: PC to PC links with a wake-on-LAN address are accepted again.
+- Fixed: release notes without a bold title are no longer folded down to a lone More; the animation Preview replays the whole animation.
+- Startup, Sensors, Power and Lighting pages: tighter layouts; Sensors shows units in their own column; Startup shows new startup apps first and folds the impact list.
+- Phone app: alerts from the PC open from a bell next to Settings, in full.
+- Sensors: the "Couldn't save some changes" panel opens again (it lost its import in the UI merge).
+- Help on audio, voice and controller labels no longer depends on having opened the page first.
+- Page help that moved onto labels can be found in search again.
+- Notifications no longer flash on start.
+- Shared UI foundation: consistent radii and alpha borders, clearer off switches, label help, distinct chip kinds, named letter avatars, empty states and longer notifications with persistent actions. The page-tour button now uses a compass. Shared popovers, text, focus, selection and accessibility preferences follow the same tokens. Edge fades on scrolling rows and toast exits follow the same motion rules as before. Page migrations and visual acceptance are pending.
+- The Home clock's time stamp no longer changes on every redraw, the Spikes list's duration column fits "about 7 min", and the device-kind chips under Tray and taskbar are no longer separate search results.
+- Home: PC status shows where CPU and GPU temperatures sit against their hot limit, and the Clock tile keeps its week or month switch in its header.
+- Game profiles: fewer help buttons (help sits on the setting name), no all-caps group labels, letter avatars for games and apps without art, and one clear empty state.
+- Performance overlay: vendor-app warnings share one line that opens the list, sensor and RivaTuner states use labelled status chips, and group names are sentence case.
+- Death counter: status chips say what they mean, delete buttons are styled as dangerous, and empty lists say what to do next.
+- Deck bar: Reset widgets no longer asks first; it can be undone from the notice instead.
+- CPU and GPU: one short vendor-app line, shared chip styles, a power-limit tick on the Power range, and field help on the labels.
+- Fans: one "?" on Speeds instead of 17, a compact Safeguards line, the 60 s trial bar only while a change is pending, ramp fields with units inside, and a dashed and dotted preview chart.
+- Lighting and Cooler display: one compact vendor line, zone toggles in the shared chip style, mouse help shown as text, and a Light, Paint and Clear selector as an alternative to painting by drag.
+- Mixer: clearer app roles, output profiles and rules, searchable label help, and labeled equalizer controls.
+- Mic: quieter setup help, clearer processing status, and Undo after stopping Voice or resetting processing and effects.
+- Soundboard: labeled speech input with retry feedback, clearer empty states, and sound-length bars on a linear scale.
+- Device batteries: neutral capability chips, warning markers on battery bars, and cards that fit their contents.
+- Controller: clearer status and key choices, quieter label help, battery history labels, and useful empty states.
+- Sensors: heat checks stay with their chart, temperature ranges mark the hot threshold, and field help stays on its label.
+- Processes: safety results use consistent status symbols, counts read as metadata, and search and key fields have visible labels.
+- Power use: measured and estimated figures read more clearly, with simpler sections and save errors beside the settings.
+- Drive health: drive readings come before warning controls, missing readings are explained, and rating errors stay beside the form.
+- This PC: capabilities use neutral labels, sections have fewer boxes, and storage bars mark the low-space threshold.
+- Session reports: missing game art uses letter avatars, help stays in readable disclosures, and loading uses a skeleton.
+- Crashes: filters have visible labels, source states use consistent status symbols, and empty histories explain what is available.
+- Network: lag-spike columns line up, game filters have a clear selected state, and recording and empty states read more clearly.
+- Arrange windows: clearer window and workspace states, quieter rule editors, and Undo when deleting a saved workspace.
+- Display: help on labels, simpler monitor sections, clearer capability labels, and named brightness and contrast controls.
+- Screen tools: clearer color contrast results and empty states, plus retry when captures, mirrors or OCR languages cannot be read; clearing color history offers Undo.
+- Taskbar: Clock Contrast comes before Windhawk, with quieter help and clearer live, game-safety and mod states.
+- Music & volume pop-ups: simpler setting groups, consistent player and capability states, and clearer placement controls.
+- Clipboard: labeled history search, clearer empty and error states, less boxed-in details, and directly labeled, proportional history charts.
+- Clean up: one chip look, the selected-share ring, a real empty state and a warning chip that sits inside its tile.
+- Disk space: file types are bars instead of a ring, and the drive cards no longer repeat "Scanned".
+- Apps: reported sizes are bars instead of a ring, Uninstall sits apart from the other actions, and chips show one kind each.
+- Startup apps and Startup optimizer: one "?" per card (reasons open under "Why this"), plain chips, no stacked warnings.
+- Windows tweaks: status, tradeoff and undo chips no longer all look like warnings; selected rows use a fill, not a stripe.
+- Power & time: fields have visible labels, Reset is kept away from Start, and the plan options show short hints instead of "?" buttons.
+- PC to PC, Phone, Project sync, Settings and About: status chips now come from one helper and always carry an icon and a word, empty states say why and sit where the data would be, field help sits on its label instead of a separate ? button (Phone, Settings, About), the hot-corner delay slider shows its value, and card corners use the shared radius scale.
+- Release text on GitHub is a short summary from `docs/releases/<version>.md` when that file exists (5.0.0's notes rewritten that way); `publish-release.py --notes <tag>` updates a published release's text.
+- Release notes longer than GitHub allows are shortened, ending with how many changes were left out.
+
 ## 5.0.0 — 2026-11-27
+- Phone app 0.6.0 (Deck.apk on this release): the phone app of this version, with the Stats page, Wake the PC, Voice, microphones, the new Screen view and the power-saving step for Tecno, Infinix and itel. The Deck.apk first attached was an older build, so replace it if you installed it.
 - Fixed: Performance overlay's Format, Look and Behaviour tabs no longer stay on their loading placeholder the first time you open them.
 - Search finds every page's current labels again.
 - Phone app: on Tecno, Infinix and itel phones, Settings › Connection has a new step that opens the phone's power saving page, where choosing No Restrictions for Deck stops the phone from freezing it in the background.
@@ -648,6 +716,7 @@ All notable changes to Deck. Setups for each version are on the [Releases](https
 ### Taskbar page
 - New **Desktop › Taskbar** page: Windhawk's version and mods with on/off switches (only shell mods, checked afterwards), a check that Windhawk stays out of your games, and a banner with **Put back** if the shell kept crashing.
 - Its **Clock Contrast** tab runs the clock-color helper from Deck: status, a Run switch, a live sample with the colors and contrast it picked, and settings you can try, then **Save**, **Discard** or **Reset to defaults**. It says plainly that it checks less often behind full-screen games but never stops.
+
 ### Gaming
 - "Ready to play?" card on Gaming and as a Home tile: each check says Ok, Look at this or Unknown, with its reason and an Open link. Check again is off while a game is in front.
 - Game profiles: "Games in other folders" (Add a folder, a name pattern, Try, Apply, Remove) lists the games found by each rule; a found game says which rule found it, and is listed once.

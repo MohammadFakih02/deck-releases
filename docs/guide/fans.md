@@ -55,7 +55,7 @@ Curve points are always in °C, even when Deck shows Fahrenheit elsewhere.
 
 - **All fans** sets every fan to one mode. It says **Mixed** when fans differ.
 - One row per fan: its name, live **RPM**, the signal Deck sends ("25% signal", not a measured speed) and the last 60 seconds of speed. The arrow folds the fan's settings. Click the name to open its curve.
-- Per fan: **Mode**, **Follows**, **Ramp up (%/s)** and **Ramp down (%/s)** (how fast the signal may rise or fall; 0 is off; **Reset to default** clears both), and the trigger rule's fields.
+- Per fan: **Mode**, **Follows**, **Ramp up** and **Ramp down** (in %/s: how fast the signal may rise or fall; 0 is off; **Reset to default** clears both), and the trigger rule's fields.
 - Headers that read 0 RPM are hidden. **Show unconnected fans** lists them with "No speed: empty header or no speed wire".
 
 **Try for 60 s** runs only your pending changes for a minute, with **Keep** and **Restore now**. Without an answer, or if Deck closes, the saved settings come back.

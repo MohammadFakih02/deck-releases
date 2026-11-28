@@ -67,7 +67,7 @@ Switch the overlay's mode with **Show** on the On screen tab.
 
 ## Battery tab
 
-Every saved controller, on the same cards as [Device batteries](devices.md), with the same options. Below the cards is the **Battery % history** of the live controller with the lowest level. The time left needs 30 minutes of use and a 5 % drop; until then it says **Time left: learning**.
+Every saved controller, on the same cards as [Device batteries](devices.md), with the same options. Below the cards is the **Battery history (%)** of the live controller with the lowest level. The time left needs 30 minutes of use and a 5 % drop; until then it says **Time left: learning**.
 
 Deck reads controller batteries every two seconds without any vendor software. If the tray icons and the overlay are both off, nothing is read.
 
