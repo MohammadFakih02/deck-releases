@@ -2,6 +2,10 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.0.6 — 2026-11-29
+
+- Taskbar › Clock Contrast: when Windhawk or the painter is missing or too old, a setup card at the top walks you through it: **Get Windhawk**, **Copy painter code** (Deck now carries the painter), **Open Windhawk**, then **Check again**.
+
 ## 5.0.5 — 2026-11-28
 
 - Search: microphones, speakers, shortcuts, hotkeys and FPS drops now put the right page first.
@@ -2531,7 +2535,7 @@ The first public release.
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
-## Unreleased
+## 5.0.6 — 2026-11-29
 - Gaming opens with fewer redraws: its background reads share one redraw per frame.
 
 - Pages no longer show an explanation line under their tabs; links to other pages and to Settings are now small icons at the end of the tab row.

@@ -38,6 +38,7 @@ Windhawk does the changing; Deck only turns its mods on and off, reads what they
 ## Clock Contrast
 
 - **Run Clock Contrast:** on or off. Off gives the clock its normal colors back. While the separate ClockContrast app is running, Deck leaves it alone and the **Live** card says "The separate ClockContrast app is painting the clock. Close it first."
+- **Setting up the painter:** Windhawk paints the clock. When Windhawk or the painter is missing or older than 2.2, a card at the top lists the steps: **Get Windhawk** (from windhawk.net), **Copy painter code**, **Open Windhawk** and press Create a New Mod (to update: open ClockContrast Colorizer and press Edit), paste the code over the sample, press Compile Mod, then **Check again**.
 - **Status:** Running or Off, and the painter's state: **Painter working**, **Painter missing**, **Painter too old** (older than 2.2; update it in Windhawk), **Painter problem** or **Clock position unknown** (for a minute or so after a Windows update).
 - Behind a full-screen game or video it checks the screen less often but keeps going.
 - **Pause behind full-screen games** (off by default): while a game fills the screen, the clock keeps its last colors and the Live card says **Paused: full-screen game in front**.
