@@ -60,7 +60,7 @@ The card at the bottom holds every other battery setting. Rows for the tray icon
 | **Show in** | **Tray icon**, **Taskbar widget** or **Both**. | Tray icon |
 | **Tray icon style** | **Ring**, **Number**, **Badge** or **Two icons**. | Ring |
 | **One icon for all devices** | One tray icon for the most urgent device. Point at it for the full list. | On |
-| **Widget style** | **Inline** (icon and percentage in the taskbar's own font), **Stacked** (icon above percentage, narrower) or **Rings**. | Inline |
+| **Widget style** | **Inline** (icon and percentage in the taskbar's own font), **Stacked** (icon above percentage, narrower) or **Rings** (the icon inside a ring that fills with the level). | Inline |
 | **Widget background** | A soft panel behind Inline and Stacked, for see-through taskbars. | Off |
 | **Moon on asleep devices** | Adds a small moon after an asleep device in the widget. | Off |
 | **Color by level** | Green while charging, red when low. | On |
@@ -77,11 +77,13 @@ The taskbar widget sits just left of the notification area and moves and hides w
 - Controllers: Xbox, PlayStation, GameSir and other pads Windows knows. More on [Controller](controller.md#battery-tab).
 - Bluetooth devices that give Windows a level (the number Windows' Bluetooth settings show), plus Bluetooth LE devices with the standard battery service. A headset with no other source uses its hands-free level, marked "Bluetooth hands-free, approximate".
 - Logitech wireless mice, keyboards and headsets, on a Unifying, Bolt or Lightspeed receiver or direct.
-- Wireless headsets on their USB dongle: SteelSeries Arctis 7, Pro and Nova 7, Corsair Void and HS, HyperX Cloud Alpha Wireless.
+- Wireless headsets on their USB dongle: SteelSeries Arctis 7, Pro and Nova 7, Corsair Void and HS, HyperX Cloud Alpha Wireless and Cloud III Wireless.
 - Razer wireless mice (DeathAdder, Viper, Basilisk, Naga, Cobra, Lancehead, Mamba, Pro Click).
 - Other USB devices that report a standard battery level, such as some UPS units.
 
 Deck only sends read requests, the same ones the makers' own apps use. Controllers are read every few seconds, Bluetooth devices once a minute, Logitech, Razer and dongles about every 5 minutes. Plugging something in or waking the PC reads them all again. With every tray icon and warning off, nothing is read.
+
+For HyperX Cloud III Wireless, cable connection and disconnection messages are also read between battery queries. The charging state normally changes on the next device update, about two seconds later; other busy devices can delay it. The battery percentage keeps its last reading until the next battery query.
 
 ## Copy device report
 

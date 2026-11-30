@@ -8,7 +8,7 @@ The page has two tabs: **Profiles** and **Sensors**. Related pages: [CPU](cpu.md
 
 ## What you need
 
-- An NVIDIA graphics card. AMD and Intel graphics have no GPU page; [Sensors](sensors.md) shows their temperature and load. On an NVIDIA card or driver without tuning, the page says "GPU tuning isn't supported by this graphics card or driver" with a link to **PC status › Sensors**.
+- An NVIDIA graphics card. AMD and Intel graphics have no GPU page; [Sensors](sensors.md) shows their temperature and load. On an NVIDIA card or driver without tuning, the page says "GPU tuning isn't supported by this graphics card or driver".
 - Deck running as administrator. Without it the page shows **Card changes need administrator** with **Restart as administrator**. See [Why Deck needs administrator](getting-started.md#why-deck-needs-administrator).
 - Some controls depend on the card: **Highest speed** and **Lowest speed** need Volta or newer, **Memory speed** needs Ampere (RTX 30) or newer, and **Temperature limit**, **Voltage boost** and the voltage curve show only when the card offers them.
 - Some laptop cards don't let the power limit change. **Highest speed** and **Memory speed** still save power there.

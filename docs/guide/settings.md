@@ -66,8 +66,6 @@ When Deck is ended from outside (a crash, Task Manager, a driver installer), a s
 
 To show or hide Project sync, use [Features](#features).
 
-Tours never start on their own: press the tour button next to the search box to play the tour of the page you are on.
-
 ## Features
 
 Hide areas or pages you don't use. Hiding only removes the entry.

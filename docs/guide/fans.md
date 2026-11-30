@@ -4,7 +4,7 @@ Where to find it: Hardware › Fans
 
 Control the case, CPU and pump fans on your motherboard with fixed speeds, temperature curves and quiet hours.
 
-The page has three tabs: **Speeds**, **Curves** and **Calibrate & extras**. Graphics card fans are set on [GPU](gpu.md) (the **Hardware › GPU** link at the top).
+The page has three tabs: **Speeds**, **Curves** and **Calibrate & extras**. Graphics card fans are set on [GPU](gpu.md).
 
 The most important thing to know: the motherboard takes the fans back whenever Deck quits, crashes or is ended. See [What happens if Deck crashes or quits](#what-happens-if-deck-crashes-or-quits).
 

@@ -59,7 +59,7 @@ On PCs with a battery: the **Report date**, **Full charge / design capacity** an
 - The report refreshes at most once a day and waits while a game runs. If it fails it says **Report unavailable. Reopen this page tomorrow to try again.**
 - Reports stay on your PC. A capacity drop of another 5 % adds a line to **Activity**.
 
-Each app's power use on battery is on [Power use](power-use.md); the **PC status › Power use** link at the top of the page opens it.
+Each app's power use on battery is on [Power use](power-use.md).
 
 ### Good to know
 

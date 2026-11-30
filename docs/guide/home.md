@@ -138,8 +138,6 @@ The first time, Deck opens on Home with two cards:
 - An introduction that says how to open Deck again, with **Change Deck's look**, **What Deck found on this PC** and **Dismiss introduction**.
 - **First steps**: a few pages worth visiting on your PC. A tick means you visited it. **Dismiss first steps** removes the list.
 
-Tours never start automatically. Press the tour button next to search to play the tour of the page you are on.
-
 ## Recommended setup
 
 - Keep Quick panel with the top-left corner, and set a keyboard shortcut for opening Deck over games.

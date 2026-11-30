@@ -2,6 +2,14 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.0.7 — 2026-11-30
+
+- Removed the page tour button (the compass next to search) and the tours behind it, and the small shortcut buttons to other pages at the top of many pages (for example Controller, Lighting and Cooler display on Device batteries). They added clutter.
+- In-game overlay without RivaTuner (Riot Vanguard games): the overlay key and switch now show or hide it at once instead of at its next refresh, and its fonts load when the game starts, not at the first press.
+- Device batteries › taskbar widget: **Rings** redrawn: the device icon sits inside a clean level ring in the taskbar's own text colour, with no solid pill, so it fits dark, light and repainted taskbars. Widget background and the moon mark now work with Rings too.
+- With Clock Contrast running, the battery widget judges the taskbar light or dark from the colours Clock Contrast measured, so a taskbar mod that repaints the bar no longer gets a light pill on a dark bar.
+- HyperX Cloud III Wireless: charging and unplug events are read between battery queries, so the charging state updates on the next device update instead of waiting for the five-minute battery poll.
+
 ## 5.0.6 — 2026-11-29
 
 - Taskbar › Clock Contrast: when Windhawk or the painter is missing or too old, a setup card at the top walks you through it: **Get Windhawk**, **Copy painter code** (Deck now carries the painter), **Open Windhawk**, then **Check again**.

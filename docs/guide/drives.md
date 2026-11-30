@@ -10,7 +10,7 @@ Drive health needs administrator. Disk space works without it, but scans a whole
 
 Where to find it: PC status › Drive health
 
-Deck reads each drive's own health data (S.M.A.R.T.), as CrystalDiskInfo does, every 10 minutes. **Check drives** reads again now. Links at the top open **Clean up › Disk space** and the warning thresholds in Settings.
+Deck reads each drive's own health data (S.M.A.R.T.), as CrystalDiskInfo does, every 10 minutes. **Check drives** reads again now.
 
 This is an early warning, not a clean bill of health: a drive can fail without one. Keep a backup even when it says Good.
 

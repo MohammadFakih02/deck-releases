@@ -4,7 +4,7 @@ Where to find it: Audio › Mixer
 
 Choose where sound plays, set every volume, send apps to different outputs and switch outputs automatically.
 
-**Mixer** has two tabs: **Playback** and **Devices**. Your voice itself (the mic Deck uses, its test, clean-up and effects) is on [Mic](voice.md). Links under the title open **Taskbar › Music & volume pop-ups** and **Devices › Device batteries** (headset sidetone and auto power-off, see [Device batteries](devices.md#headset-controls)).
+**Mixer** has two tabs: **Playback** and **Devices**. Your voice itself (the mic Deck uses, its test, clean-up and effects) is on [Mic](voice.md). 
 
 Everything here uses Windows' own audio controls, the same ones as the Windows volume mixer and Sound settings. Deck installs no audio driver and doesn't touch games, so it is safe with anti-cheat.
 

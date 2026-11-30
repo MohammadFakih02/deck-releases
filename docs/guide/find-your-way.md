@@ -55,6 +55,3 @@ With the box empty, search shows your **Pinned** and **Recent** pages. Pin a res
 
 The **Activity** button next to the search box counts the changes Deck is holding (a fan setting, a game mode). Open it for **What Deck changed**, with **Undo** for each change. See [What Deck changed](home.md#what-deck-changed). To hide the button, turn off **Show Activity** in [Settings › Appearance](settings.md#appearance).
 
-## Page tours
-
-The **Show me around this page** button next to the search box plays a short tour of the page. Tours never start on their own.
