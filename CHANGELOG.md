@@ -2,6 +2,11 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.0.9 — 2026-12-02
+
+- Home › Current game no longer fails with "Couldn't show this tile" when the running game has no cover picture. A game page header without hero or banner art no longer shows a stray word.
+- Device batteries: a mouse is never shown with a headset's photo because their names look alike (a Logitech PRO X 2 mouse showed the PRO X headset in the tray). The Logitech PRO X SUPERLIGHT 2 mouse gets its own product photo.
+
 ## 5.0.8 — 2026-12-02
 
 - CPU, GPU and Fans: the small charts show the last five minutes as soon as the page opens (Deck keeps these readings in the background), instead of "Collecting…" until the page had been open for a while. A line appears from the second reading and fills the card. Small changes stay small: a 42 to 43 °C wobble no longer fills the whole chart height.
