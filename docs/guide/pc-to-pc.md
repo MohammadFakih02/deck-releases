@@ -107,7 +107,7 @@ Sends the list of apps installed here so another PC can install them with winget
 
 1. Pick the PC in **Send to**.
 2. Search the list or turn on **Runtimes and system parts** to see those too. Apps are grouped (Everyday apps, Creative tools, System tools, Development, More installed apps).
-3. Select apps (**Select all shown**, **Select none**) and press **Send N apps to** the PC.
+3. Select apps (**Select all shown**, **Select none**) and press the send button, which names how many apps go to which PC (it reads **Send apps** until you pick some).
 4. On the other PC, press **Install these apps** in Transfers.
 
 **Scan again** reads the installed apps again. Needs winget (App Installer) on both PCs. Apps winget doesn't know can go as installer files from Send.

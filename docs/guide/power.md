@@ -103,7 +103,7 @@ Only time at the PC counts: about two minutes without keyboard or mouse resets t
 **Time rules** change fans, lighting or volume at set times.
 
 1. Press **Add a rule** and name it.
-2. Choose the time and the days (**Mon** to **Sun**, **Weekdays**, **Weekends** or **Every day**).
+2. Choose the time and the days: one button per day, **Mon** to **Sun**; press each day the rule should run.
 3. Pick a **Fans** preset, a **Lighting** effect and a **Volume**, or leave a field on **Leave as is**.
 4. Press **Save rules**.
 

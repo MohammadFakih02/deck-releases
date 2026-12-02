@@ -2,6 +2,15 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.0.10 — 2026-12-02
+
+- Guide: eleven places named buttons by a wrong or old name (Clipboard, Display, Gaming, Network, PC to PC, Phone, Time rules, Windows tweaks); they now use the names the app shows.
+- Developer tools: the full check is about twice as fast (its two slowest browser tests are split across several windows).
+- Developer tools: the release check no longer runs the full accessibility sweep (over 30 minutes); it is run on demand during UI work. The 12-page accessibility guard test still runs with the other tests.
+- Developer tools: a release no longer stops to ask for the manual upgrade drill or for a typed yes about the hardware checklist; a commit that changes only tools or tests no longer needs the two doc files.
+- Developer tools: the search index check no longer fails depending on the time of day.
+- Developer tools: release builds use the same fast build settings as local installs (about 6 minutes instead of about 29). Start-up time and idle cost measured the same; the program file is about 4 % larger.
+
 ## 5.0.9 — 2026-12-02
 
 - Home › Current game no longer fails with "Couldn't show this tile" when the running game has no cover picture. A game page header without hero or banner art no longer shows a stray word.

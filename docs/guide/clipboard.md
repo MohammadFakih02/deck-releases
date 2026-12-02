@@ -47,7 +47,7 @@ Keys work while you aren't typing in a box.
 | **Send to phone** | Sends the text or one file to your connected [phone](phone.md). |
 | **Delete** | Removes the item. |
 | **Float on screen** | Images only: shows the picture in a small window that stays on top and never takes the keyboard. |
-| Preview | Text in full (the first 20,000 characters show; paste uses all of it), a larger image, or file names and paths with **Show in folder**. |
+| Preview | Text in full (the first 20,000 characters show; paste uses all of it), a larger image, or file names and paths with **Show in Explorer**. |
 
 ### Paste as
 

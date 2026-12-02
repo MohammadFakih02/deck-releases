@@ -63,7 +63,7 @@ Deck finds games in two ways:
 - The chips under **Find a game** filter the list: **Favorites**, **Custom profile**, **Playing**, **Backlog**, **Finished**, **Dropped** and your tags. They combine. **Show all** clears them.
 - **Save this filter** keeps a combination as a chip (up to 12).
 - The list has sections: **Playing now**, **Custom profile** and **All other**.
-- On a game's banner, set its **Status** (**Playing**, **Backlog**, **Finished**, **Dropped**, or **No status**) and press **+ Tag** to add tags (up to 8, 1 to 24 characters).
+- On a game's banner, set its **Status** (**Playing**, **Backlog**, **Finished**, **Dropped**, or **No status**) and press **Tag** (the button with a plus) to add tags (up to 8, 1 to 24 characters).
 - **Pick a game** suggests what to play: **Playing** games first, then **Backlog**. **Short** keeps games whose sessions averaged 45 minutes or less. **Another** shows the next one, **Open** selects it.
 
 Library choices don't change how a game runs. **Playing** is a status you set; **Playing now** means the game is running.
@@ -310,7 +310,7 @@ A moment is saved when you would notice it:
 - A drop: the frame rate stays more than a fifth under the last eight seconds' speed for 1.5 s, or a third under for 0.5 s.
 - A stutter: a frame of 100 ms or more, or two shorter hitches within three seconds.
 
-A single late frame, or a lower but smooth speed in a menu or cutscene, isn't saved. A session keeps its 20 worst moments. The **Moments** table lists them newest first: time, FPS, slowest frame and main cause. Open one for the frames around it, up to three likely causes with **Try** advice, and what Windows logged. **All readings** shows every sensor around that moment.
+A single late frame, or a lower but smooth speed in a menu or cutscene, isn't saved. A session keeps its 20 worst moments. The **Moments** table lists them newest first: time, FPS, slowest frame and main cause. Open one for the frames around it, up to three likely causes with **Try** advice, and what Windows logged. **All sensors** shows every sensor around that moment.
 
 **Whole PC froze** means Deck itself was paused for half a second or more, with the temperatures and Windows events around it. **Frame data gap** means the frame source paused; it doesn't prove the PC froze.
 

@@ -83,7 +83,7 @@ The delay from your PC to the regions a game's servers run in.
 
 These are stand-in servers per region, not your match's server, so a real match can differ a little.
 
-1. Pick a game. Installed games come first; use **Find a game** or **Show all games**.
+1. Pick a game. Installed games come first; use **Find a game**, or the "Show all N games" link under the list (**Show fewer** folds it again).
 2. The first look tests it (about 3 seconds). **Test again** repeats it.
 3. Read each region's delay and loss. **Lowest delay** is at the top. Under 60 ms is good, under 110 ms is fair.
 

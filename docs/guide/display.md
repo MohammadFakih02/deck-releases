@@ -18,7 +18,7 @@ Each monitor has one card, headed by its number, name (**Main** for the primary 
 
 | Control | What it does |
 |---|---|
-| **Refresh rate** | One button per rate. If the monitor runs below its top rate, a line says so and **Use N Hz** switches to it. Common rates show first; **Show all rates** shows every one. |
+| **Refresh rate** | One button per rate. If the monitor runs below its top rate, a line says so and **Use N Hz** switches to it. Common rates show first; the link under them ("All N rates") shows every one, and **Fewer rates** folds them again. |
 | **Resolution** | The monitor's modes, largest first. |
 | **Scale** | Windows' display scaling; the recommended one is marked. |
 | **Orientation** | **Landscape**, **Portrait**, **Landscape (flipped)** or **Portrait (flipped)**. |

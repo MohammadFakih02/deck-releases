@@ -46,7 +46,7 @@ Afterwards each tweak shows **Applied**, **Not confirmed yet** or **Failed** wit
 
 Before a change, Deck records exactly what was there: the value and type, "not set", a service's start type or a task's state. **Undo** puts back that value, not a textbook default, even months later. Applying a tweak twice never overwrites the first record. If the undo list was changed outside Deck, it is set aside and Deck says so.
 
-If a value changed after Deck applied it, Undo first shows **Review changed settings before putting them back** with **Before**, **Applied** and **Current**, and lets you **Keep current values** or **Restore previous values**.
+If a value changed after Deck applied it, Undo first shows **Review changed settings before restoring them** with **Before**, **Applied** and **Current**, and lets you **Keep current values** or **Restore previous values**.
 
 ### After a change
 
