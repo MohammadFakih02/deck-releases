@@ -2,6 +2,24 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.1.0 — 2026-12-02
+
+- Saving and backups: a save made while a backup (or another part of Deck) was reading the same file could fail with "Access is denied", and a backup that met a file being saved gave up completely. Each now waits briefly for the other.
+- Developer tools: the full check runs every Rust test in its own process and in a fresh temp folder that is removed afterwards, so tests cannot disturb each other (11 seconds slower; `-Quick` keeps the fast run). Needs `cargo install cargo-nextest --locked` once.
+- Overlay in anti-cheat games: Deck's own overlay now looks like the RivaTuner one: the same row spacing, letters as heavy, and a dark edge all round the letters instead of a shadow on one side. Still different: no Graph row, and no game memory value.
+- Overlay in anti-cheat games: the overlay key answers faster in games that keep shortcut keys to themselves, such as League of Legends (after the first press, Deck no longer waits 100 ms on each press), and Deck's own overlay starts faster at a match (its fonts are loaded once, and its thread is exempt from Windows' power throttling).
+- Mixer › Output › ⋯ › **Device picture**: choose the headset model for an output whose name does not say it, or use your own picture. Before, such an output could only show the plain symbol.
+- Now playing: when a player publishes a song's cover a few seconds after its title, Deck now takes the new cover instead of keeping the earlier song's.
+- Device batteries › Tray and taskbar: new switch **Device pictures in the widget**. Off shows a symbol for the kind of device in the taskbar widget, as before pictures were added (on by default).
+- Device batteries: **Use my own picture…** sits directly in a device's options; the Advanced fold stays only on headsets that have extra controls.
+- Keep awake: if Windows refuses the request, Deck now says "Couldn't keep the PC awake" and shows Off instead of showing On while the PC can still sleep.
+- Keep awake: every way of starting it (page, search, phone) uses the same limit of 1 to 43,200 minutes (30 days) and the same refusal message; unknown or incomplete requests are refused and change nothing. "+30 min" and the search command are not offered when the length would be over the limit.
+- Keep awake: "What Deck changed" shows a timed run's end on your local clock (with the date when it is a week or more away; the Power page, timers and shutdown plans show that date too) instead of a UTC time, and putting it back no longer turns Keep screen on back on.
+- Keep awake: "While an app runs" says "Waiting for the app" on Home and the Power page until the app starts, and ends after 10 minutes if it never does, with a notice.
+- Keep awake: the tray, Home and the page agree on whether it is on, including a timed run that has run out.
+- Keep awake: restoring a workspace puts a timed, app or downloads run back as it was while it is still valid and keeps your Keep screen on choice; after Deck restarts it leaves Keep awake alone. The workspace preview says which kind of run is on instead of a single word.
+- Developer tools: the comment check accepts file headers, contracts on public functions and marked why-notes (a note may run over several lines), and still refuses plain comments.
+
 ## 5.0.10 — 2026-12-02
 
 - Guide: eleven places named buttons by a wrong or old name (Clipboard, Display, Gaming, Network, PC to PC, Phone, Time rules, Windows tweaks); they now use the names the app shows.

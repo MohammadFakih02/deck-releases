@@ -16,6 +16,7 @@ One button per output Windows has turned on, up to four; the rest are under **Mo
 
 - **Spatial sound** opens Windows' Sound settings, where each output has its own spatial sound choice. Deck changes nothing there.
 - **⋯ › Rename device** changes the name Windows and every app show, handy when two outputs are both called "Speakers".
+- **⋯ › Device picture** sets the picture an output shows. Deck finds a known headset's photo from the device's name; when the name does not say the model (a headset that Windows lists only by its brand, for example), pick the model from the list, or choose **Use my own picture…**. **Automatic (from the device's name)** goes back to the name. The picture is kept on this PC only.
 - **⋯ › Turn devices on or off** lists every output with a switch, like Windows' Enable and Disable. An output that is off disappears from all apps until you turn it back on.
 
 To switch the output from the tray, right-click the Deck icon and open **Sound output** in the Hardware group. It never changes the microphone.

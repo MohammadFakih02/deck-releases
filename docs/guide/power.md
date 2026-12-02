@@ -28,9 +28,9 @@ The card shows **On** or **Off** and **Keeping awake** or **Not keeping awake**.
 
 | Card | What it does |
 |---|---|
-| **For a duration** | Type 1 to 1440 **Minutes** and press **Start duration** (or Enter). |
+| **For a duration** | Type 1 to 43,200 (30 days) **Minutes** and press **Start duration** (or Enter). |
 | **Until downloads finish** | Set **Downloading above** (default 100 KB/s) and **Then quiet for** (default 1 min), then **Start watching downloads**. It waits for a download to begin, then ends once downloads have been quiet that long. |
-| **While an app runs** | Pick an app in **Choose a running app…**, then **Start watching app**. It ends when the app closes. You can start it before the app opens. |
+| **While an app runs** | Pick an app in **Choose a running app…**, then **Start watching app**. It ends when the app closes. You can start it before the app opens; the page says "Waiting for" the app, and the watch ends after 10 minutes if the app never starts. |
 
 A download is an unfinished download file in your Downloads folder that is still being written (such as `.crdownload` or `.part`), a Steam download in progress, or network traffic above your speed. When a downloads keep awake ends, a notification says so.
 

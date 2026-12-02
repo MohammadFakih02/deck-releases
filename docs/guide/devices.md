@@ -63,6 +63,7 @@ The card at the bottom holds every other battery setting. Rows for the tray icon
 | **Widget style** | **Inline** (icon and percentage in the taskbar's own font), **Stacked** (icon above percentage, narrower) or **Rings** (the icon inside a ring that fills with the level). | Inline |
 | **Widget background** | A soft panel behind Inline and Stacked, for see-through taskbars. | Off |
 | **Moon on asleep devices** | Adds a small moon after an asleep device in the widget. | Off |
+| **Device pictures in the widget** | Shows each device's picture in the widget. Off shows a symbol for the kind of device, as before pictures were added. | On |
 | **Color by level** | Green while charging, red when low. | On |
 | **Hide while charging** | Hides charging devices from the tray, pop-up and widget. | Off |
 | **Hide when full** | Hides full devices until their level drops. | Off |
