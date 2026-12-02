@@ -16,7 +16,7 @@ Every place that shows a device battery uses the same words:
 | --- | --- | --- |
 | Live | The device answered Deck's last check. Also **Charging**, plugged in or low. | 89% · live |
 | **Asleep** | The device stopped answering. Most wireless mice and headsets sleep when idle; Deck keeps the last level and shows its age. | 89% · asleep · 4 min ago |
-| Not seen | No answer for 24 hours. The device leaves the tray, pop-up and widget and moves to **Not connected for a day**. | 89% · not seen · 3 days ago |
+| Not seen | No answer for 24 hours. The device leaves the tray, pop-up and widget and moves to **Not connected**. | 89% · not seen · 3 days ago |
 
 Only a live level can trigger a low-battery warning. A device with no level shows **No reading**, never 0 %.
 
