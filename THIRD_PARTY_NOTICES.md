@@ -12,6 +12,7 @@ Deck's own code is under the [MIT licence](LICENSE). It ships or uses the follow
 | Manrope (text font) | `ui/fonts/Manrope-var.woff2`; licence in `ui/fonts/OFL-Manrope.txt` | SIL OFL-1.1 | https://github.com/googlefonts/manrope |
 | Chakra Petch (WOFF2 and decoded TTF number face) | `ui/fonts/`, embedded in native battery art; licence in `ui/fonts/OFL-ChakraPetch.txt` | SIL OFL-1.1 | https://github.com/m4rc1e/Chakra-Petch |
 | resvg / usvg / tiny-skia (the controller overlay's art) | linked into `Deck.exe` | MIT / Apache-2.0 | https://github.com/linebender/resvg |
+| gridstack.js 14.1.1 (the Edit Home grid: drag, swap and resize) | `ui/vendor/gridstack/`; licence in `ui/vendor/gridstack/LICENSE` | MIT | https://github.com/gridstack/gridstack.js |
 | Win11Debloat by Raphire: tweak recipes (registry values, Windows build ranges), the built-in app list and its ratings, the empty Start layout (`start2.bin`) | `src-tauri/tweaks/` (made by `tools/tweaks/build.py` at a pinned commit) | MIT | https://github.com/Raphire/Win11Debloat |
 | WinUtil by Chris Titus Tech: tweak recipes (registry values with their original values) | `src-tauri/tweaks/tweaks.json` (made by `tools/tweaks/build.py` at a pinned commit) | MIT | https://github.com/ChrisTitusTech/winutil |
 | pull-microsoft-store by sht2017: the request flow for Microsoft's update service (FE3) used by Get Store apps | `src-tauri/src/tweaks/storedl.rs` (Deck's own Rust, same protocol) | MIT | https://github.com/sht2017/pull-microsoft-store |

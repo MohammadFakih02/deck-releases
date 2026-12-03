@@ -2,6 +2,27 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.1.1 — 2026-12-03
+
+- Edit Home is rebuilt on gridstack.js (MIT, bundled): drag a card anywhere on it, drop it on a card of the same size to swap them, resize from the right edge, the bottom edge or the corner; cards float up to fill gaps, and a card never cuts off its content. The edit controls sit in the top bar (Add widget, ⋯, Discard, Done), so editing no longer pushes Home down or covers cards; Edit Home and Home place every card the same.
+- Edit Home › ⋯ › **Spacing**: Touching, Tight or Normal space between cards. The menu also holds Fit to content, Line up rows, Reset layout, Change while playing and How editing works.
+- Home no longer moves its cards while Deck opens: cards were measured during the opening zoom, and a card whose content arrives late keeps its last height for the first two seconds.
+- Home starts higher on the page. PC status shrinks by folding the Hot-at bars, then Speed and Free, then Temp and Total, then Energy; Power and Used always stay. In a narrow card the gauges go two by two. Profile names stay on one line. Power & timers keeps its timer buttons on one row. Sound shows each app's own icon.
+- Now playing: a wide cover (a video thumbnail) stays wide and the card keeps its height when the cover arrives.
+- Music pop-up: the player's own volume slider works for Firefox-family browsers (Waterfox, Firefox, LibreWolf), and for a browser with several media tabs it sets the browser's volume, which it says. New **Look › Opacity** slider. At a small size the text, buttons and cover shrink to fit and the time labels give way to the progress bar. A browser pausing for under a second while a page loads shows no pause or resume card.
+- Apps: icons no longer turn into letters when the page asks for many at once (each icon now waits up to 30 s instead of 5, and a slow one is never remembered as missing). Store app updates show each app's own icon.
+- Apps › Store apps & updates: the progress ring shows only while an app downloads or installs (a failed or stopped one shows its icon), apps being worked on are listed first, then failed, waiting and the rest, and a failure says in plain words what went wrong (the full Windows message in its tooltip) with **Open in Microsoft Store** next to it.
+- Apps › Installed and Built-in apps show each app's own icon: a desktop app whose uninstall entry has none takes its main program's icon (never an uninstaller's), a built-in app its package's. Store updates install again when Deck runs as administrator: Windows refuses an administrator's install of an app's per-user resources ("windows.MRT … The data is invalid", shown as 0x80073CF9, seen with WhatsApp), so Deck now has the signed-in user run the install and reads its answer. An open app is closed for its update, as the Install button says. Try again after a failed install no longer downloads a finished file again, and a kept file that no longer matches is deleted so the next try fetches it anew.
+- RivaTuner: after an anti-cheat game such as League of Legends ends, Deck starts RivaTuner again in the tray (with its own silent switch, as its start-with-Windows task does) instead of opening its main window.
+- Phone: the Deaths card no longer shows for a game whose counting is off (or with the Death counter off).
+- Apps › App updates: after Check for updates the page follows the check to its end; before, it could stay on "Not checked" because it asked for progress before the check had begun. Store updates and Installed: codecs, runtimes and extensions show their package logo, and apps installed by Windows Installer that are not in Windows' list show their product icon.
+- Phone tab: a connected phone shows as **Connected** instead of a number that looked like something new.
+- Audio › Mixer: the Output card and the volume and Now playing row are shorter, so more App volume rows fit; the headset picture keeps its size. A second player shows as a compact row with a small cover instead of a second big card.
+- Now playing: a cover with plain bars at its sides (a square album cover in a wide video thumbnail) is cropped to the picture inside.
+- Music pop-up at a small size: the cover leads, the progress bar spans the card and can be dragged to seek, and the player's own volume slider shows the player's icon.
+- Store updates: a finished update for an app that was already updated shows the app's name and icon instead of its Store id.
+- Device batteries: a Logitech mouse on a receiver that fell asleep is asked again every 30 s instead of every 5 minutes, and any message from it makes Deck ask at once, so it shows live soon after it is moved. A receiver's "unknown device" or "unreachable" answer counts as asleep instead of busy. Not yet checked on a real receiver mouse.
+
 ## 5.1.0 — 2026-12-02
 
 - Saving and backups: a save made while a backup (or another part of Deck) was reading the same file could fail with "Access is denied", and a backup that met a file being saved gave up completely. Each now waits briefly for the other.
