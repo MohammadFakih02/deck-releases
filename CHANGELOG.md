@@ -2,6 +2,21 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.1.2 — 2026-12-03
+
+- Home: opening it no longer slides the panels into place (page switches never animate); dragging and resizing in Edit Home still glide.
+- Overlay: RivaTuner stays open again after Deck starts it. Since 5.1.1 it closed by itself a few seconds after each start, so the overlay key seemed to do nothing or opened and closed it at random.
+- Performance overlay › Behavior: **Who draws the overlay** is one choice of three: Deck in anti-cheat games (RivaTuner everywhere else, opened again after), RivaTuner in every game (except League of Legends and Valorant), or Deck in every game. It replaces the RivaTuner / Deck buttons and the separate anti-cheat switch; your current setup is kept. When RivaTuner is closed for a game, a line says which.
+- Deck's own overlay: the dark edge round the letters is thin and even, like RivaTuner's, instead of a heavy 2-pixel rim.
+- Overlay key: showing or hiding the overlay no longer waits for RivaTuner's 32-bit helper, which at times held a press for 5 to 11 seconds; the helper now works on its own, gives up after 3 seconds, and only the newest press counts.
+- Overlay: when the key starts RivaTuner, the text appears as soon as RivaTuner is up instead of up to one update later; a start that met Deck busy for a moment is tried again instead of being dropped.
+- Overlay: a switch RivaTuner did not take is tried again; RivaTuner installed while Deck runs now works without restarting Deck; text that could not be cleared while RivaTuner was busy no longer stays on screen.
+- Overlay in League of Legends and Valorant: after RivaTuner refused to close and was then closed by hand, Deck's own overlay draws again for that match.
+- Overlay: per-core clocks and temperatures now use GHz and °F when chosen (they showed MHz and °C under those labels); the average and lows no longer stay on show after the game stops drawing.
+- Overlay shortcut while a game blocks shortcuts: pressing a modifier again while the main key stays down no longer counts as a press.
+- Performance overlay page: the status line says "Overlay off" instead of "Drawing over" a game while the overlay is off; the frame-limit rows are hidden while Deck draws the overlay (they do nothing then); an unknown limit state shows as unknown, not Off.
+- Snap zones: the zones no longer stay on screen after a window drag that Windows never reports as finished. In a game, right-clicks used to turn them on and off by themselves; the zones now go as soon as the window leaves its move.
+
 ## 5.1.1 — 2026-12-03
 
 - Edit Home is rebuilt on gridstack.js (MIT, bundled): drag a card anywhere on it, drop it on a card of the same size to swap them, resize from the right edge, the bottom edge or the corner; cards float up to fill gaps, and a card never cuts off its content. The edit controls sit in the top bar (Add widget, ⋯, Discard, Done), so editing no longer pushes Home down or covers cards; Edit Home and Home place every card the same.
