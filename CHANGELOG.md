@@ -2,6 +2,13 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.1.5 — 2026-12-03
+- Music pop-up: after you resume a song in a browser, the seek bar no longer jumps to the end for a moment, and the bar and the time now move together without flicker.
+- Music pop-up: the card appears faster after a pause for Firefox-family browsers (the browser name is no longer looked up again on every wake).
+
+- Performance overlay: with the **Deck** card chosen, Deck no longer closes RivaTuner when League of Legends or Valorant runs. The card says "RivaTuner left alone", and now it is, in every game; before, Riot games closed it with "Riot Vanguard blocks it".
+- Performance overlay › Behavior (RivaTuner card): a new list, **RivaTuner off in these apps**. RivaTuner does not hook or draw in the apps you add; nothing else changes. It applies the next time the app starts. Remove an app and it follows RivaTuner's own settings again. An app can be on this list or on "Deck draws in these games instead", not both.
+
 ## 5.1.3 — 2026-12-03
 
 - Performance overlay › Who draws the overlay: two choices, **RivaTuner** or **Deck**. With RivaTuner, a list says in which games Deck draws instead: games with an anti-cheat (on as before), League of Legends and Valorant, and any game you add by its program name (Add by program name). League of Legends and Valorant now keep RivaTuner unless you add them (before, Deck always closed RivaTuner for them).
