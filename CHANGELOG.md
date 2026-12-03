@@ -2,6 +2,10 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.1.3 — 2026-12-03
+
+- Performance overlay › Who draws the overlay: two choices, **RivaTuner** or **Deck**. With RivaTuner, a list says in which games Deck draws instead: games with an anti-cheat (on as before), League of Legends and Valorant, and any game you add by its program name (Add by program name). League of Legends and Valorant now keep RivaTuner unless you add them (before, Deck always closed RivaTuner for them).
+
 ## 5.1.2 — 2026-12-03
 
 - Home: opening it no longer slides the panels into place (page switches never animate); dragging and resizing in Edit Home still glide.
