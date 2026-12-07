@@ -10,7 +10,7 @@ The Power & time area controls when your PC sleeps, shuts down or reminds you of
 | [Timers & breaks](#timers--breaks) | Timers, a stopwatch, break reminders and time rules. |
 | [Shut down when…](#shut-down-when) | Shut down, sleep, restart and more when something happens or at a set time. |
 
-Home's **Power & timers** tile and the tray menu's **Keep awake** reach the same features ([Home](home.md)). None of these pages change your Windows power plan, and none touch a game.
+Home's **Power** tile and the tray menu's **Keep awake** reach the same features ([Home](home.md)). None of these pages change your Windows power plan, and none touch a game.
 
 ## Keep awake
 

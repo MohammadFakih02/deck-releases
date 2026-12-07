@@ -85,7 +85,7 @@ Quitting stops everything Deck runs in the background: hot corners, clipboard hi
 
 ## The Home tiles
 
-A new install shows **Sound**, **Pinned & frequent apps**, **PC status**, **Power & timers** and **Now playing**, plus the game tile while a game runs. Add the rest with **Edit Home**. Tiles update live, but a tile you are using is left alone until you finish.
+A new install shows **Sound**, **Pinned & frequent apps**, **PC status**, **Power** and **Now playing**, plus the game tile while a game runs. Add the rest with **Edit Home**. Tiles update live, but a tile you are using is left alone until you finish.
 
 | Tile | What it shows |
 |---|---|
@@ -93,7 +93,7 @@ A new install shows **Sound**, **Pinned & frequent apps**, **PC status**, **Powe
 | **PC status** | A ring and **Temp**, **Speed**, **Power** for CPU and GPU, **Used**, **Free**, **Total** for memory, and download and upload for **Network**. **Energy** shows **Today**, **This month** and **Gaming** in kWh and opens [Power use](power-use.md). **Choose sensors** picks the cards and **Drives and free space**. |
 | **Sound** | Master volume, the default output and up to three apps. See [Mixer](sound.md). |
 | **Pinned & frequent apps** | Up to eight apps. Right-click one for **Open**, **Show file** and **Pin to home** or **Unpin**. |
-| **Power & timers** | Your shutdown plan with **Cancel**, timers, one-tap timers (5 to 60 min), **Keep awake** and **Shut down when…**. See [Power](power.md). |
+| **Power** | A running timer, or one-tap timers (5, 10 and 15 min), **Keep awake** and **Shut down when…** with your shutdown plan. See [Power](power.md). |
 | **Now playing** | The song or video playing, with previous, play/pause and next. |
 | **CPU & GPU profiles** | Switch CPU and GPU profiles. **Set by** names the game that set them. |
 | **Quick actions** | **Keep awake** and **Light mode** switches, and **Color picker**, **Text extractor**, **Ruler**, **Lock**, **Turn off display** and **Sleep** (Sleep asks first). |
@@ -114,10 +114,11 @@ Turn on **Home changes while you play** in Edit Home to give Home a second layou
 ## Editing Home
 
 1. Press **Edit Home**.
-2. Drag a tile's bar to move it and its corner to resize it. The eye hides it; **Fit** sizes it to its content.
-3. **Add widget** lists the tiles that are not on the board.
-4. **Fit to content** and **Line up rows** tidy the whole board. **List view** shows **All Home tiles** with width, height, **Move up** and **Move down**, for use with the keyboard.
-5. Press **Done** to keep the changes, or **Discard changes** to undo everything since you started. **Reset layout** returns to Deck's default.
+2. Drag a tile to move it: it snaps to the grid and the others make room. Tiles come in fixed sizes; point at a tile to pick another size. The round badge at its corner removes it from Home.
+3. **Add tile** shows the tiles that are not on Home, each with a preview and its sizes.
+4. **More** holds **Spacing**, **Line up tiles** and **Reset layout**, which returns to Deck's default.
+5. With the keyboard: arrow keys move the focused tile, Shift and an arrow key change its size, Delete removes it.
+6. Every change is saved at once. Press **Done** to finish, or **Discard** to undo everything since you started.
 
 Your layout is part of your settings, so a [backup](settings.md#backups) includes it.
 

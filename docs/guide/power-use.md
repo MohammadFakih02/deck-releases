@@ -29,9 +29,13 @@ A bar and up to five rows for this month: **CPU** and **GPU** (**Measured**), **
 
 The last five measured days: date, a bar, hours measured, kWh and the cost. **Show N more** lists up to 31 days.
 
+## Per month
+
+Every month Deck has measured: its kWh, hours measured and the cost. Costs carry a $ sign.
+
 ## Price and supply
 
-- **Price per kWh**: your price in your own currency, from 0 to 10000. Leave it blank to hide costs.
+- **Price per kWh ($)**: your price, from 0 to 10000. Leave it blank to hide costs.
 - **Power supply**: its 80 PLUS rating and watts (Gold, 750 W until you pick yours). Deck estimates the PSU loss from it.
 - **Count monitors**: off by default. On, it adds the watts you type for the whole time.
 

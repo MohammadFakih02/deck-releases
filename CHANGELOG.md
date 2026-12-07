@@ -2,6 +2,40 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.2.0 — 2026-12-07
+- PC status › Power use: costs carry a $ sign (today, this month, gaming, each day), the price row says it is in dollars, and a new **Per month** list shows every month's kWh, hours measured and cost.
+- Removable name chips: hovering the X only brightens it (no blotch behind it).
+- Edit Home works like phone widgets: each tile has a few fixed sizes (pick one from the size chip that shows on hover or focus, or Shift and the arrow keys), drags snap to whole columns and rows, the other tiles make room smoothly, and nothing springs back or breaks after you let go. Your saved arrangement is kept and moved to the nearest sizes.
+- Edit Home looks like Home: no title bars, dashed outlines or striped corners; a small round button removes a tile, the whole tile is the drag handle, and the bar has Add tile, More, Discard and Done.
+- Add tile opens a gallery with a preview, a short description and the sizes of each tile; the tile goes into the first free spot.
+- Every move, size change, removal and addition is saved at once, so pressing Done right after a drop keeps it; Discard asks before putting Home back. The same immediate save now applies to customizing PC status › Graphs.
+- Narrow windows show Home and Edit Home as one column of tiles in the same order; the separate list view is gone.
+- Home tiles work like phone widgets: each tile is drawn for its size, bigger sizes add content, and nothing is cut off or scrolls inside a tile. Every tile has the same header: icon, full title and at most one item at the end, a status chip or an arrow that opens the tile's page (the text links "Open", "Mixer" and "1 more player" are gone).
+- Home › Power (was "Power & timers"): a running timer is one large row with its ring time, pause and cancel; with no timer, "No timer running" and 5, 10 and 15 min quick timers in one row. Keep awake and Shut down when… are two equal rows that share the rest of the tile at every size; Keep awake says when Windows would put the PC to sleep, and a planned shutdown is cancelled with its X.
+- Home › Clock: switching between Week and Month no longer changes the tile's height. The time is larger, the week sits at the bottom of the tile, running timers sit beside the date, and the Week/Month button is back at the end of the title row.
+- Home › Ready to play: at the wide size each check is a row with its state; the header has the result chip only, and Check again is a small button next to the time of the last check.
+- Home › PC status: Choose sensors is the sliders button at the end of the Energy row and opens a dialog; the tile menu is gone.
+- Home tiles have one surface each: no boxes inside boxes. PC status separates its gauges with thin lines and shows energy as plain figures, the CPU & GPU profiles tile and Power use dividers, and Now playing shows flat cover art sized to the tile with elapsed and total time under the bar. Nothing playing shows the same layout with a placeholder cover and greyed-out buttons.
+- Home › Pinned & frequent apps is an app launcher: app icon over its full name (up to two lines), up to 12 apps, right-click or the menu key for Show file, Pin and Open.
+- Home › Current game: the game name is the title with the ⋯ menu beside it, the death counter sits in the body with its count in words ("14 deaths"), the play figures have no box, and "Review in Game profiles" is a normal button. The widest size adds last time's FPS and 1% low.
+- Edit Home › Discard puts back only Home's arrangement: settings another page saved while Home was being edited are kept, and nothing is asked when Home itself did not change. The same applies to customizing PC status › Graphs.
+- Edit Home: Escape while dragging a tile ends the drag and no longer hides Deck. In a narrow window (one column), moving a tile up or down changes only its place in the column; the wide arrangement and the order of the other tiles stay as they were.
+- Edit Home: the spot where a dragged tile will land has a clear dashed accent outline drawn above the lifted tile; buttons inside tiles are dimmed while editing (they do nothing then); the round remove button is smaller, sits clear of the title icon and can be clicked over its whole area on every tile, including Current game and Now playing; Ready to play keeps its remove and size buttons when its checklist reloads. Add tile shows a small real picture of each tile and names its sizes (for example 4 × 3). With reduced motion a lifted tile no longer grows.
+- The first Home of a new install has no gaps when no game is running or nothing is playing, and Pinned apps there shows full names.
+- Switches: the knob of an Off switch is larger and easier to see in every theme, including the light one.
+- Older saved Home arrangements keep a tile's width when that width is allowed, so they load without gaps; an arrangement saved with the previous default layout opens as the new default.
+- Home › Quick actions: eight equal buttons, icon over name, with a dot for the two switches; the "?" is gone (each button says what it does on hover). Gaming actions adds Mute sound, Keep awake and shortcuts to Game profiles, Death counter and Performance overlay at its taller size; the CPU and GPU strip has a title row and load history at its taller size.
+- Home › Clock: the same time size and date lines in Week and Month, one round mark for today, and the Week view shows last, this and next week (this and next at the wide size).
+- Home › Disk space, Clipboard, What Deck changed, I want my PC to be… and Ready to play use one row style (icon, name, detail). Disk space leads with the total free space; Ready to play shows each check's own reason; What Deck changed has Undo all in its title row and shows "Before:" on each change; the goal tile lists the modes it set and what they were before.
+- Home › Sound shows up to four apps, every row with the same icon square, one fill colour for the volume and a thin line under it for the sound level; at the wide size the output picker spans the tile above two columns of volume rows.
+- Home › Network: the legend line and the dashed average line are gone; the graph takes the space.
+- Home › PC status warns again when the CPU or graphics card runs hot or memory is nearly full (a chip on the Energy row), and Choose sensors works before the first reading.
+- Home › PC status: the Network card shows again when you pick it in Choose sensors; it was hidden whenever the separate Network tile was also on Home.
+- Home: the tile menus no longer offer Edit Home; use the Edit Home button at the top of Home.
+- Switches everywhere look like switches: a rounded track with a clear outline and a round knob that grows and slides across when on (they were boxes with a square knob).
+- Removable name chips (Chat mix apps, game tags, Death counter and Phone lists): a small X inside the chip instead of a large round button.
+- Audio › Chat mix: the balance slider runs across the card with its value centred under it; the Chat and Game app rows sit side by side below a divider.
+
 ## 5.1.5 — 2026-12-03
 - Music pop-up: after you resume a song in a browser, the seek bar no longer jumps to the end for a moment, and the bar and the time now move together without flicker.
 - Music pop-up: the card appears faster after a pause for Firefox-family browsers (the browser name is no longer looked up again on every wake).
