@@ -113,7 +113,7 @@ Frame rate limit:
 
 Recommended: leave the profiles on **Don't change** until you have ones you trust, and cap demanding games just under the refresh rate for less heat and noise.
 
-The section also holds [Target FPS](#target-fps-power-saver) for a game (not on the Default profile), and an **Energy and cost** line whose **Power use** button opens [Power use](power-use.md).
+The section also holds [Target FPS](#target-fps-power-saver) for a game (not on the Default profile).
 
 ### While playing
 

@@ -104,6 +104,7 @@ OLED black and Pure black look best and save power on OLED screens.
 | **Clock speeds** | **MHz** or **GHz**. Offsets on the Hardware pages stay in MHz. | MHz |
 | **Network speed** | **Mb/s (megabits)** or **MB/s (megabytes)**. 8 megabits are 1 megabyte. | Mb/s |
 | **Temperature** | **°C** or **°F**. Fan curves and limits stay in °C. | °C |
+| **Memory** | **MB** or **GB** for memory readings in PC status › Sensors. The Performance overlay keeps its own choice. | MB |
 
 ## Search
 

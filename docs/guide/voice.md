@@ -88,6 +88,19 @@ The defaults aim for a natural voice:
 
 Values you never moved follow these defaults. Values you moved, or imported from MicDrop, stay.
 
+### High quality noise suppression
+
+In the **Noise suppression** stage, **High quality** swaps in a larger model: DPDFNet by Ceva (Apache-2.0), run by the dpdfnet-native library. It is off by default, and normal noise suppression stays the fallback.
+
+- The first time you turn it on, the row says what it costs and offers **Download (10 MB)**. Nothing is downloaded until you press it. A bar shows the megabytes and percent, with **Cancel**; a failed download says why and offers **Try again**.
+- Your voice reaches others about 40 ms later, which you notice with **Hear myself**, and it uses more CPU.
+- It runs only while Deck has VB-CABLE to itself (the usual case). While the cable is shared, or when it was too slow on your PC, normal noise suppression takes over and the row says so. Turn **High quality** off and on to try again.
+- It needs a processor with AVX2 and FMA. On others the row only says so.
+- While it runs, the stage shows **High quality** instead of its strength.
+- **Remove download** deletes the files and turns it off. Uninstalling Deck removes them too.
+- If Deck ends unexpectedly while High quality is on, it stays off at the next start until you turn it on again.
+- **Natural** turns it off with the rest of the stage.
+
 ## Effect
 
 Starred effects, **None** and the one in use are buttons. **All effects** opens the full list: change an effect's controls, star it for the tray and phone, **Duplicate as my own…**, **Rename…**, **Move up** or **Move down** (the tray and phone follow this order) or **Reset its settings**.

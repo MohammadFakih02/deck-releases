@@ -16,7 +16,7 @@ One button per output Windows has turned on, up to four; the rest are under **Mo
 
 - **Spatial sound** opens Windows' Sound settings, where each output has its own spatial sound choice. Deck changes nothing there.
 - **⋯ › Rename device** changes the name Windows and every app show, handy when two outputs are both called "Speakers".
-- **⋯ › Device picture** sets the picture an output shows. Deck finds a known headset's photo from the device's name; when the name does not say the model (a headset that Windows lists only by its brand, for example), pick the model from the list, or choose **Use my own picture…**. **Automatic (from the device's name)** goes back to the name. The picture is kept on this PC only.
+- **⋯ › Device picture**, or right-click an output, sets the picture an output shows. Deck finds a known headset's photo from its USB model, else from the device's name; when neither says the model (a headset that Windows lists only by its brand, for example), pick the model from the list, or choose **Use my own picture…**. **Automatic (from the device's model or name)** goes back to that. A USB headset keeps its picture when you plug it into another USB port. The picture is kept on this PC only.
 - **⋯ › Turn devices on or off** lists every output with a switch, like Windows' Enable and Disable. An output that is off disappears from all apps until you turn it back on.
 
 To switch the output from the tray, right-click the Deck icon and open **Sound output** in the Hardware group. It never changes the microphone.
@@ -60,6 +60,36 @@ When an app reports a song or video to Windows, this card shows it with **Previo
 
 ## Devices
 
+Three cards, in this order: **App outputs**, **Switch automatically** and **Microphones**.
+
+### App outputs
+
+Send each app to its own output, for example a game on your headset and music on the speakers. One row per app playing sound, one column per output; **Default** follows Windows. Apps appear only while they play: start something and press **Refresh**. System sounds always follow the default output.
+
+**Remember app volumes** (off by default), at the bottom of the card, keeps each app's last volume for each output, so speakers and headphones can have different app levels.
+
+The card's ⋯ menu has **Reset sound changes…**: it restores the outputs and volumes Deck changed on this page and turns off **Switch automatically** and **Remember app volumes**, after asking.
+
+### Switch automatically
+
+Changes the output when a headset connects or a game starts. The switch at the top right turns it on or off; it starts off. The card holds the **Rules** and, beside them, the **Output profiles** a rule can apply.
+
+#### Rules
+
+**Add rule** picks when it fires:
+
+| When | What it does |
+| --- | --- |
+| **A headset or output connects** | When an output whose name contains your text appears, makes it the default (**Use the connected output**) or applies an output profile. |
+| **An app starts (output goes back when it closes)** | Applies an output profile while the program runs. Your earlier outputs and volumes come back when it closes, even after a restart or crash. |
+| **A game is in front (output goes back when it is not)** | The same, while that game is in front. A quick Alt+Tab doesn't flip it. |
+
+App rules need a saved output profile and **Switch automatically** on. While a game is in front, only that game's rules switch anything. A rule that is working says **In force now**. If Deck can't restore the earlier output (it was unplugged), the rule shows **Retrying reset · 2 min**; after that, choose the output yourself on Playback. Rules only react to devices and apps that appear after Deck has started.
+
+#### Output profiles
+
+**Save current outputs** stores the **Output**, an optional **Calls output** and, with **Include current app outputs and app volumes**, each playing app's output and volume. **Apply profile** applies one; a device that isn't connected is skipped and named. Profiles never change the microphone.
+
 ### Microphones
 
 One row per microphone, with chips for its jobs: **Apps** (the default for apps), **Calls**, **Muted** and **Listen on**. A row's ⋯ menu has:
@@ -74,37 +104,9 @@ One row per microphone, with chips for its jobs: **Apps** (the default for apps)
 
 **Test mic on calls** (off by default) checks your call microphone when Zoom, Teams, Discord, Skype, Webex, Slack or WhatsApp starts. It warns when the mic is missing, muted, nearly silent or playing on your speakers, or when calls use a different mic from apps. It only reads settings and never records.
 
-### Auto switching
-
-The top card turns automatic switching on or off. It starts off. **Remember app volumes** (off by default) keeps each app's last volume for each output, so speakers and headphones can have different app levels.
-
-### App outputs
-
-Send each app to its own output, for example a game on your headset and music on the speakers. One row per app playing sound, one column per output; **Default** follows Windows. Apps appear only while they play: start something and press **Refresh**. System sounds always follow the default output.
-
-### Output rules
-
-**Add rule** picks when it fires:
-
-| When | What it does |
-| --- | --- |
-| **A headset or output connects** | When an output whose name contains your text appears, makes it the default (**Use the connected output**) or applies an output profile. |
-| **An app starts (output goes back when it closes)** | Applies an output profile while the program runs. Your earlier outputs and volumes come back when it closes, even after a restart or crash. |
-| **A game is in front (output goes back when it is not)** | The same, while that game is in front. A quick Alt+Tab doesn't flip it. |
-
-App rules need a saved output profile and **Auto switching** on. While a game is in front, only that game's rules switch anything. A rule that is working says **In force now**. If Deck can't restore the earlier output (it was unplugged), the rule shows **Retrying reset · 2 min**; after that, choose the output yourself on Playback. Rules only react to devices and apps that appear after Deck has started.
-
-### Reset changes
-
-**Reset all** restores the outputs and volumes Deck changed on this page and turns off **Auto switching** and **Remember app volumes**.
-
-### Output profiles
-
-**Save current output profile** stores the **Output**, an optional **Calls output** and, with **Include current app outputs and app volumes**, each playing app's output and volume. **Apply profile** applies one; a device that isn't connected is skipped and named. Profiles never change the microphone.
-
 ## Recommended setup
 
-- **Headset and speakers:** save a profile for each, add an **A headset or output connects** rule, and turn on **Auto switching**.
+- **Headset and speakers:** save a profile for each, add an **A headset or output connects** rule, and turn on **Switch automatically**.
 - **Gaming with chat:** put the game on your headset and music on the speakers in **App outputs**, and save it as a profile that includes app outputs.
 - **Calls:** choose **Use for calls** on your headset mic, turn on **Test mic on calls**, and run **Test (5 s)** on [Mic](voice.md) once.
 
@@ -114,7 +116,7 @@ App rules need a saved output profile and **Auto switching** on. While a game is
 
 **The device I want isn't listed.** It may be turned off. Use **⋯ › Turn devices on or off** on Output, or **Turn microphones on or off** on Microphones.
 
-**A rule didn't fire.** Check that **Auto switching** is on, the rule's text is part of the output's name, and an app rule has a profile and a program name with `.exe`.
+**A rule didn't fire.** Check that **Switch automatically** is on, the rule's text is part of the output's name, and an app rule has a profile and a program name with `.exe`.
 
 **I hear an echo or howl.** **Listen on** is set on a mic while you use speakers. Choose **Turn Listen off** in its menu.
 
@@ -124,7 +126,7 @@ App rules need a saved output profile and **Auto switching** on. While a game is
 
 **Is this safe with anti-cheat?** Yes. Deck changes volumes and devices through Windows and doesn't touch games.
 
-**What does Deck change?** Default devices, volumes, app outputs, mic mute, boost and Listen, device names and on/off, only when you ask or when a rule fires. **Reset all** restores what Deck changed.
+**What does Deck change?** Default devices, volumes, app outputs, mic mute, boost and Listen, device names and on/off, only when you ask or when a rule fires. **Reset sound changes…** in the App outputs ⋯ menu restores what Deck changed.
 
 **Does anything record my voice?** No. The mic test measures levels in memory and keeps nothing.
 

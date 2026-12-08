@@ -105,7 +105,7 @@ The phone as a controller is set up on [Phone](phone.md).
 
 **No battery shown.** Switch the controller on or plug in its receiver. Some controllers don't report a battery.
 
-**The tray icon doesn't show.** Turn on **In tray** on the controller's card in Devices › Device batteries, and check **Show in** under **Tray and taskbar**.
+**The tray icon doesn't show.** Turn on **Show in tray** on the controller's card in Devices › Device batteries, and check **Show in** under **Tray and taskbar**.
 
 ## FAQ
 

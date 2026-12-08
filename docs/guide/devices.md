@@ -26,10 +26,11 @@ Every device with a percentage keeps a history for 30 days. The history button (
 
 ## Each device's options
 
-- **In tray**: show the device in the tray icon and taskbar widget. Off, it stays on this page only.
+- **Show in tray** (**Show in widget** or **Show in tray and widget**, following **Show in**): show the device there. Off, it stays on this page only.
 - **Warn in games**: show the low-battery warning on a small card over a game.
 - **Warn at**: Off, or 5 to 40 % in steps of 5. You get one warning per discharge.
 - **Rename**: type a name and press **Save name**. **Use "<name>"** goes back to the device's own name.
+- **Use my own picture…** (on a connected device's card): pick a picture file for the card; **Remove picture** goes back to Deck's own.
 - **Forget**: for a device that is asleep or not seen, removes its choices and last level.
 
 A headset Deck knows also lists what its family offers (**Battery**, **Charging**, **Sidetone**, **Mic light**, **Auto off**, **Chat mix**, **EQ**, **Voice prompts**). A check mark means Deck reads it. The list comes from [HeadsetControl](https://github.com/Sapd/HeadsetControl)'s device list.
@@ -53,23 +54,22 @@ These headsets don't report their own values, so the card shows the last value D
 
 ## Tray and taskbar
 
-The card at the bottom holds every other battery setting. Rows for the tray icon only show while tray icons are on; rows for the widget only while the widget is on.
+The card at the bottom holds every other battery setting: **Show in**, then **Look** and **Devices**. Rows for the tray icon only show while tray icons are on; rows for the widget only while the widget is on. Its ⋯ menu has **Copy device report**.
 
 | Setting | What it does | Default |
 | --- | --- | --- |
 | **Show in** | **Tray icon**, **Taskbar widget** or **Both**. | Tray icon |
 | **Tray icon style** | **Ring**, **Number**, **Badge** or **Two icons**. | Ring |
 | **One icon for all devices** | One tray icon for the most urgent device. Point at it for the full list. | On |
-| **Widget style** | **Inline** (icon and percentage in the taskbar's own font), **Stacked** (icon above percentage, narrower) or **Rings** (the icon inside a ring that fills with the level). | Inline |
+| **Widget style** | **Inline** (icon and percentage in the taskbar's own font), **Stacked** (the device's picture or a large symbol above a small battery that holds the number, narrower) or **Rings** (the icon inside a ring that fills with the level). | Inline |
 | **Widget background** | A soft panel behind Inline and Stacked, for see-through taskbars. | Off |
 | **Moon on asleep devices** | Adds a small moon after an asleep device in the widget. | Off |
 | **Device pictures in the widget** | Shows each device's picture in the widget. Off shows a symbol for the kind of device, as before pictures were added. | On |
 | **Color by level** | Green while charging, red when low. | On |
+| **Show new devices** | Which kinds start shown the first time Deck sees them; each card keeps its own switch. | Controllers, headsets, mice |
 | **Hide while charging** | Hides charging devices from the tray, pop-up and widget. | Off |
 | **Hide when full** | Hides full devices until their level drops. | Off |
-| **Say when a device is charged** | One notice when a device finishes charging. | On |
-| **Show new devices** | Which kinds show the first time Deck sees them. | Controllers, headsets, mice |
-| **Device report** | **Copy device report** (see below). | |
+| **Say when a device is charged** | One notice when a device finishes charging. Low-battery warnings are set on each card. | On |
 
 The taskbar widget sits just left of the notification area and moves and hides with the taskbar. It hides when no device is shown or when there is no room. On a crowded taskbar it can cover task buttons.
 
@@ -88,7 +88,7 @@ For HyperX Cloud III Wireless, cable connection and disconnection messages are a
 
 ## Copy device report
 
-To ask for support for a device Deck can't read, press **Copy device report** and paste it into a bug report. It lists device ids and descriptors only: no names, Bluetooth addresses, serial numbers or file paths.
+To ask for support for a device Deck can't read, open the ⋯ menu on **Tray and taskbar**, choose **Copy device report** and paste it into a bug report. It lists device ids and descriptors only: no names, Bluetooth addresses, serial numbers or file paths.
 
 ## Troubleshooting
 
@@ -96,7 +96,7 @@ To ask for support for a device Deck can't read, press **Copy device report** an
 
 **The level doesn't change for a long time.** Bluetooth devices report a new level only now and then.
 
-**I turned on In tray and nothing appears.** The device must have answered in the last 24 hours. Check **Show in**, **Hide while charging** and **Hide when full**.
+**I turned on Show in tray and nothing appears.** The device must have answered in the last 24 hours. Check **Show in**, **Hide while charging** and **Hide when full**.
 
 **My mouse says asleep while I'm using it.** Logitech, Razer and dongle readers ask about every 5 minutes, so it turns live at the next check.
 

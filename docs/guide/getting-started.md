@@ -92,4 +92,4 @@ More in [Settings › About](settings.md#updates). What changed in each version 
 2. To remove your data too, select **Also delete my settings, profiles and death history**. Leave it clear if you may reinstall.
 3. The uninstaller removes Deck's scheduled tasks, shortcuts, firewall rules, the PawnIO driver (if Deck installed it) and logs, and restores CPU power plans.
 
-Windows tweaks and sound changes stay as you set them. To get Windows back exactly as it was, undo them first: on [Windows tweaks](tweaks.md), and **Reset all** on [Mixer › Devices](sound.md#devices). Where Deck keeps data: [Settings](settings.md#where-deck-stores-data).
+Windows tweaks and sound changes stay as you set them. To get Windows back exactly as it was, undo them first: on [Windows tweaks](tweaks.md), and **Reset sound changes…** in the App outputs ⋯ menu on [Mixer › Devices](sound.md#devices). Where Deck keeps data: [Settings](settings.md#where-deck-stores-data).

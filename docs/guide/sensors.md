@@ -10,7 +10,7 @@ Related: [Performance overlay](overlay.md) (sensors over a game), [Alerts](alert
 
 ## What you need
 
-- CPU temperature and power, per-core clocks and the motherboard's sensors need administrator. Without it the page shows **Sensors need administrator** with **Restart as administrator**. See [Getting started](getting-started.md#why-deck-needs-administrator).
+- CPU temperature and power, per-core clocks and the motherboard's sensors need administrator. Without it the page shows **Sensors need administrator** with **Restart as administrator**, above a **Basic sensors** card that needs no administrator: processor load, memory in use, free disk space and, with an NVIDIA card, the graphics card's temperature, load, power, clock, fan and video memory. See [Getting started](getting-started.md#why-deck-needs-administrator).
 - The **Frametimes** graph needs RivaTuner Statistics Server. Deck can install it from [Performance overlay](overlay.md).
 - The sensors depend on your PC. The page shows what is there and hides the rest.
 

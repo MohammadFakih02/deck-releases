@@ -28,6 +28,7 @@ Deck's own code is under the [MIT licence](LICENSE). It ships or uses the follow
 | `cssparser`, `cssparser-macros`, `selectors`, `dtoa-short` (Tauri's HTML handling) and `option-ext` (folder lookup) | unmodified crates from `src-tauri/Cargo.lock`, linked into `Deck.exe` | MPL-2.0 | https://github.com/servo/rust-cssparser, https://github.com/servo/stylo, https://github.com/upsuper/dtoa-short, https://github.com/soc/option-ext |
 | `webpki-roots` (Mozilla's list of root certificates, for HTTPS) | unmodified crate, linked into `Deck.exe` | CDLA-Permissive-2.0 | https://github.com/rustls/webpki-roots |
 | crossbeam-channel (audio commands) | linked into `Deck.exe` | MIT / Apache-2.0 | https://github.com/crossbeam-rs/crossbeam |
+| DPDFNet by Ceva (model 2 weights `dpdfnet2_48khz_hr.f32`), run by the dpdfnet-native 0.1.0 library (`libdpdfnet.dll`), both unmodified | the optional High quality noise suppression pack, downloaded only when turned on; never in the setup; licence downloaded with it as `LICENSE-dpdfnet.txt` | Apache-2.0 | https://github.com/ceva-ip/DPDFNet |
 | Tauri and the Rust crates in `src-tauri/Cargo.lock` | linked into `Deck.exe` | MIT / Apache-2.0 and others (see each crate) | https://crates.io |
 
 The PawnIO driver and modules are unmodified copies of the upstream signed binaries; their source code is available at the links above. Deck talks to the driver only through its documented IOCTL interface.
