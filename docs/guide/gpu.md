@@ -4,7 +4,7 @@ Where to find it: Hardware › GPU
 
 Tune an NVIDIA graphics card with saved profiles and ready-made modes, switched with one click or a key, like MSI Afterburner's profile slots.
 
-The page has two tabs: **Profiles** and **Sensors**. Related pages: [CPU](cpu.md) (profiles work the same way), [Fans](fans.md) (case and CPU fans), [Game profiles](gaming.md) (a GPU profile per game) and [Performance overlay](overlay.md).
+The page has no tabs. Related pages: [CPU](cpu.md) (profiles work the same way), [Fans](fans.md) (case and CPU fans), [Game profiles](gaming.md) (a GPU profile per game) and [Performance overlay](overlay.md).
 
 ## What you need
 
@@ -68,7 +68,7 @@ The names mean the same as on [CPU](cpu.md#built-in-modes); Efficient, Lowest po
 
 **Measure each mode's speed** (in the **Built-in modes** panel) finds the lowest voltage and fastest clock your card really holds, so Efficient, Saver and the lower modes use real numbers instead of the driver's table ("Estimated from the driver's table" until then).
 
-- Shown when Deck runs as administrator, the card has clock locks and the modes aren't hidden.
+- Shown when Deck runs as administrator, and the card has clock locks.
 - Takes about three minutes. Close games first; the screen may flicker once. It never runs the card above stock.
 - Afterwards a summary shows each mode before and after, and your profile is restored.
 - Results are saved per card and driver. Measure again after a driver update.
@@ -148,9 +148,11 @@ Click the graph first so keys reach it. **Curve tools** above the graph:
 
 **Back to the card's own curve** drops the curve completely. A locked point holds that clock on the desktop too, so the card runs warmer.
 
-## The Sensors tab
+## Asked and measured
 
-- Tiles for **Load**, **Temperature** (with **Normal**, **Warm** or **Hot**: warm from 75 °C, hot from 85 °C) and **Power**, and a chart of the last minute.
+At the bottom of the page:
+
+- **GPU sensors** opens the card on [Sensors](sensors.md) (PC status), where the load, temperature and power tiles and their chart are.
 - **Clock & limits**: core clock, what holds it back and **Power limit** in watts and percent of factory.
 - The card's name and driver, **Memory**, **Fan** (marked **Deck** or **Driver**), **Voltage**, **Video memory** and **PCIe link** (lower while idle is normal).
 - **Asked and measured**: the power limit you asked for next to what the card reports.

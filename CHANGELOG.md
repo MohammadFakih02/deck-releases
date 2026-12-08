@@ -2,6 +2,63 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.2.1 — 2026-12-08
+- Sensors › All sensors rebuilt to show less at once: up to three tiles for the chosen device (Load, Temperature, Power), one chart with a switch (Load, Temperature, Power, Clock, Voltage) instead of a big temperature card beside three small cards, and the sensor table in groups that open and close (Temperatures open). Device buttons are one line each with one reading.
+- Sensors › Graphs is shorter: one live chart with a **Temperature / Load / Power / Clock** switch replaces four separate cards; **Frame times** and **Fan speeds** stay closed until clicked.
+- Hardware › CPU and GPU: the **Sensors** tab is gone, so each is one page without a tab row. The load, temperature and power tiles and the chart it repeated are on PC status › Sensors (a **CPU sensors** / **GPU sensors** button at the bottom opens that device there). Asked and measured, the in-game clock check, Measured now, Clock & limits and the card's details are at the bottom of the page.
+- Performance overlay › Look › **Turn red when…**: the four large limit cards are four short rows in one card (name and reading now, the scale, the exact limit); the load switch is named **Color by load**.
+- Lighting: **Lights per header** (the light counts of ARGB 1 and ARGB 2) sits in the top card; the separate **Lights Deck controls** list, which repeated each zone's On or Off, is gone. **OpenRGB devices** spans the page under both columns, which now end level.
+- Sensors › All sensors: the sensor name column is wider (the Now column was wider than its numbers), and a name's help mark stays at the end of the name instead of dropping to its own line.
+- Lighting: **OpenRGB devices** moved under Reactions so the two columns end at about the same height.
+- CPU: the **Cores** tab is gone (per-core readings are on Sensors). Sensors › All sensors: the main chart card fills the height of the cards beside it instead of leaving a gap.
+- Fixed: the active sub-tab (Sensors, Performance overlay) showed two underlines; it has one straight line now.
+- Fixed: help on a label no longer opens by hovering or focusing the label (it kept reappearing as the page updated). It opens from the small question mark, by click or keyboard, like every other help mark.
+- Fixed: the GPU profile editor no longer shows **Unsaved** on a profile with a voltage curve that was only opened (the curve was rewritten onto the card's points on open).
+- Labels with help show a small question mark instead of a dotted underline. Fans › Calibrate & extras: clearer section headings, a framed noise table with column names, icons no longer touch their text.
+- Fans › Speeds: each fan is its own tile, the Mode and Follows drop-downs fill their fields, and **All fans** is a proper bar.
+- Performance overlay, less repetition: **Position** moved from Look to Format, beside Arrangement; the sensor panel on Items no longer repeats the shared color and unit settings; **Color by load** is one switch (on the Load card) instead of two; the three count tiles at the top are gone; the **Reset averages** key sits with the other in-game keys.
+- Built-in modes on CPU and GPU no longer have a hide button. Shortcut keys are drawn as key caps. The Asks for / Current tables and the shared data tables have a clearer header and rows.
+- Game profiles: the **Power** section is gone. Target FPS and the Energy and cost line now sit in **Performance**. **Simulate power saving** is removed (its made-up traces said too little about a real game).
+- Fixed: a move-down arrow button no longer flips to point up while the cursor is on it. Removable tags are one plate with the remove button built in (it turns red under the cursor). The "apps may override settings" bar on Performance overlay is a proper warning strip with a turning arrow.
+- More motion across the app: the sidebar's active marker, the top tabs' highlight and the sub-tabs' underline slide to the new place; dialogs and help cards settle in from a short blur; toasts land with a small bounce; cards and Home tiles show a faint edge highlight that follows the cursor; an opened fold's rows glide in one after another. Page content still switches at once.
+- Shared controls, second pass: buttons, drop-downs and key caps sit on a small ledge and travel down when pressed; toggles carry on/off marks and a ridged knob; sliders have quarter marks and a ridged grip; segmented switches have hairline dividers; a text box shows an accent line along its bottom while focused; a tick box hints its tick on hover; status chips are tinted plates.
+- Shared controls reworked for a crisper, less rounded look (one stylesheet, `ui/css/controls.css`): buttons and drop-downs are raised keys, text boxes and segmented switches sit in a recess, corners are tighter, toggles and slider grips are rounded squares, chips are no longer pills, and scrollbars are thin and neutral instead of the page's color.
+- New motion on those controls: a highlight on a button's edge follows the cursor, the segmented switch's highlight stretches and slides to the new choice, a toggle's color wipes across with its knob, a tick draws in and its box bounces back from the press, a slider grip squeezes while dragged, and menu rows glide in one after another. Reduced motion keeps the fades and drops the movement; Reduce effects turns all of it off.
+- Shared controls: radio buttons are round (were diamonds), tick boxes have softer corners, a toggle or slider that is switched off for now no longer shows a stray frame, selected text and the text cursor use the accent colour, and key hints in search match the key caps.
+- Sliders everywhere (Display, Lighting, Fans, Flyouts, Settings and the rest): a round handle and a rounded track replace the cut-corner bar.
+- Death counter › Counter settings › Start over: one row with a **Reset…** button that opens the confirmation as a dialog, instead of boxes inside boxes.
+- Key caps for keyboard and controller shortcuts share one look (flat cap with a thicker lower edge, a small plus between keys).
+- Deck bar › Layout: Width uses the new slider, and on a wide window Width and Columns sit to the right of their labels instead of stretching across the card.
+- On/off toggles everywhere: a filled track in both states, a larger round knob with a soft shadow, and a brighter edge on hover.
+- Segmented switches: a long choice such as Skull and number no longer wraps onto two lines.
+- Death counter: **Deadliest bosses** reads as a ranked list (place, name, a bar for the share of deaths, count) and its card no longer stretches empty; **Game has none** is a plain tick box with its label instead of a pill.
+- Segmented switches everywhere (All / Active / Beaten, Update interval and the like): quieter track, tighter spacing, a selected pill with matching corners and a little depth, and unselected choices that light up on hover.
+- Performance overlay: the corner is picked by clicking a corner of the preview (corner marks show where), and **Look › Position › Corner** is four named choices; the small corner box is gone.
+- Performance overlay: sliders (Text size, From the side, Height and the like) have a round handle, and the number box lines up with the track.
+- Performance overlay: on the Format, Look and other tabs the preview is taller and never shrinks the overlay below 62 %; a long overlay fades out at the far edge instead of becoming unreadable.
+- Performance overlay › Behavior: the Add buttons have a plus, the height of their text box and a clearer look.
+- Performance overlay: the status chips (Slot free, Frames flowing, Apps not checked) wrap onto a second line instead of being cut off at the edge of the card.
+- Save backups: **Backups kept** also offers 1 and 2.
+- Game profiles: the drop-downs on a game's rows line up (Frame rate limit is the same width as the others), and **Copy from…** shows the games as a list with their picture and number of changes.
+- Apps to close: ticking or unticking an app no longer moves the page (the top card keeps one height; the hint "Tick apps in the list first" sits under the heading), and the tick and the Close it / Leave it open switch change at once instead of after Deck's answer.
+- Game profiles: the **Automatic profiles** card is gone. Its switch **Automatic game profiles** is on the Default profile's banner, **Never suggest closing** is a line at the bottom of Running apps on Apps to close (shown once it has an app), and **Not games** and the **Built-in list** are in the Other game folders dialog. The extra Default profile › Edit row is removed (the list row opens it).
+- Game profiles: **Other game folders** is a folder button at the top of Your games that opens the folder list, instead of a card at the bottom of the page.
+- Game profiles is less crowded: the filter chips, saved filters and Pick a game sit behind one **Filter** button beside the search box (it shows how many filters are chosen), and a game's banner keeps only the star; status and tags open from the game's More menu (**Status and tags**) and close with **Done**.
+- Menus opened by a "..." button (game rows, profile cards and the like) close when the button is pressed again.
+- Edit Home › More › Spacing: Touching and Tight no longer make tiles shorter, so rows no longer spill out of a tile onto the one below; a row keeps its 126 px step at every spacing.
+- Edit Home: the remove button sits inside the tile where its icon is, and the size chip sits at the top right, so neither covers a neighbour, the seek bar or the bottom of a tile.
+- Gauges: a long reading such as 125 KB/s is drawn smaller so it stays inside its ring.
+- Edit Home › More: Spacing and Default / While playing are the same kind of switch, and a clicked choice has no second outline.
+- Home › PC status: you can choose what the big number in each gauge shows (Choose sensors, the new list next to each card): usage as before, or Temp, Speed, Power, Used, Free, Total, Down, Up or Peak. The ring follows the value where it has a scale (temperature against its hot limit, free memory, upload against the peak); the matching row below is highlighted.
+- Gauges: a wide figure such as "909 KB/s" or "238 W" no longer touches the ring (capital letters in the unit count as wider); "100%" keeps its normal size.
+- Home: with Tight or Touching spacing, tiles are no longer shorter than their content, so nothing is cut off or overlaps the next tile (rows are now 126 px minus the gap, so a tile is never below its normal height).
+- HyperX Cloud III Wireless: after it was off or the PC woke, Deck could take 40 to 90 minutes to show it live again. A silent Cloud III is now asked again at least every 2 minutes, and a message from the dongle asks it at once.
+- Virtual display: the card no longer shows "problem code 4294967295", and it can be turned on and off again (Windows PowerShell gave the code as a name, not a number, so Deck lost track of the state).
+- Virtual display: turning it off works even when Windows reports a problem for it; an unreadable code no longer blocks turning it on.
+- Virtual display: if the driver is started but Windows has no extra screen (typical right after a restart), the automatic mode restarts the driver instead of calling it on; after enabling a disabled driver, a manual turn-on waits 3 s and says plainly if Windows shows no extra screen (check Win+P and Display settings); an already-started driver is reported as already on.
+- Virtual display: when switching fails in Off / No monitor / Always mode, Deck tries again after 1, 2, 4 and 8 minutes instead of giving up until the mode changes.
+
+
 ## 5.2.0 — 2026-12-07
 - PC status › Power use: costs carry a $ sign (today, this month, gaming, each day), the price row says it is in dollars, and a new **Per month** list shows every month's kWh, hours measured and cost.
 - Removable name chips: hovering the X only brightens it (no blotch behind it).

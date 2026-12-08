@@ -55,16 +55,16 @@ Deck finds games in two ways:
 | **Add a game** (+) | Pick a game's program yourself, for a game Deck hasn't seen. |
 | **Default profile** | The profile for every game without its own. |
 
-**Other game folders** (at the bottom) lists games from other stores or portable games: press **Add a folder**, give a name pattern (default `*.exe`), **Try** to see how many games it finds, then **Apply**. **Remove** drops the folder.
+**Other game folders** (the folder button at the top of **Your games**) lists games from other stores or portable games: press **Add a folder**, give a name pattern (default `*.exe`), **Try** to see how many games it finds, then **Apply**. **Remove** drops the folder.
 
 ### Organize your games
 
 - The star adds a game to favorites; favorites stay first.
-- The chips under **Find a game** filter the list: **Favorites**, **Custom profile**, **Playing**, **Backlog**, **Finished**, **Dropped** and your tags. They combine. **Show all** clears them.
+- **Filter**, beside **Find a game**, shows the filter chips: **Favorites**, **Custom profile**, **Playing**, **Backlog**, **Finished**, **Dropped** and your tags. They combine. The button shows how many are chosen, and **Clear** removes them.
 - **Save this filter** keeps a combination as a chip (up to 12).
 - The list has sections: **Playing now**, **Custom profile** and **All other**.
-- On a game's banner, set its **Status** (**Playing**, **Backlog**, **Finished**, **Dropped**, or **No status**) and press **Tag** (the button with a plus) to add tags (up to 8, 1 to 24 characters).
-- **Pick a game** suggests what to play: **Playing** games first, then **Backlog**. **Short** keeps games whose sessions averaged 45 minutes or less. **Another** shows the next one, **Open** selects it.
+- A game's **More** menu (the three dots on its row) has **Status and tags**: it shows them on the game's banner, where you set its **Status** (**Playing**, **Backlog**, **Finished**, **Dropped**, or **No status**) and press **Tag** (the button with a plus) to add tags (up to 8, 1 to 24 characters). **Done** hides them again.
+- **Pick a game**, shown with the filters, suggests what to play: **Playing** games first, then **Backlog**. **Short** keeps games whose sessions averaged 45 minutes or less. **Another** shows the next one, **Open** selects it.
 
 Library choices don't change how a game runs. **Playing** is a status you set; **Playing now** means the game is running.
 
@@ -72,7 +72,7 @@ Library choices don't change how a game runs. **Playing** is a status you set; *
 
 Deck's **Built-in list** keeps known programs out of the game list and away from Deck game mode: benchmarks and stress tests (Unigine, 3DMark, PCMark, Cinebench, FurMark, OCCT), the Roblox launcher and Studio, store launchers, crash reporters and engine editors.
 
-- Something else listed as a game? On Home, while it runs, use **Not a game**. It moves to **Not games** at the end of the Games tab.
+- Something else listed as a game? On Home, while it runs, use **Not a game**. It moves to **Not games**, in **Other game folders** (the folder button at the top of **Your games**).
 - To count a program as a game again, click it under **Not games** or **Built-in list**. A program with its own profile always counts.
 
 ## Deck game mode
@@ -94,7 +94,7 @@ Select a game (or **Default profile**). The head shows the game and its figures:
 - A change to a running game applies at once, otherwise at the next start. Every change saves at once.
 - **Use default settings** removes the game's own choices. **Copy from…** copies another game's settings.
 
-The settings are in five sections: **Performance**, **Power**, **While playing**, **PC settings** and **Saves**.
+The settings are in four sections: **Performance**, **While playing**, **PC settings** and **Saves**.
 
 ### Performance
 
@@ -113,9 +113,7 @@ Frame rate limit:
 
 Recommended: leave the profiles on **Don't change** until you have ones you trust, and cap demanding games just under the refresh rate for less heat and noise.
 
-### Power
-
-Holds [Target FPS](#target-fps-power-saver) for this game, and an **Energy and cost** line whose **Power use** button opens [Power use](power-use.md). On the Default profile it says "Pick a game to set its target FPS".
+The section also holds [Target FPS](#target-fps-power-saver) for a game (not on the Default profile), and an **Energy and cost** line whose **Power use** button opens [Power use](power-use.md).
 
 ### While playing
 
@@ -149,7 +147,7 @@ See [Save backups](#save-backups).
 
 Saves power and heat in games that run faster than you need. Pick a frame rate; while the game stays comfortably above it, Deck lowers the GPU power limit and the processor's long-term power limit step by step, and raises them again when the frame rate nears the target.
 
-It is off by default and set per game in the game's **Power** section.
+It is off by default and set per game in the game's **Performance** section.
 
 ### Requirements
 
@@ -179,22 +177,16 @@ The status line shows the live state, for example "87 FPS now, target 60: GPU 14
 
 Your original limits are saved before the first change and restored when you leave the game, change a profile or the setting, quit Deck, or after a crash at the next start.
 
-### Simulate power saving
-
-Try it on made-up FPS data; no game or hardware is touched. Pick a target and a trace (such as **Steady headroom**, **Brief FPS spikes**, **Idle menus** or **Loading screen**) and press **Simulate**.
-
-Recommended: try **Simulate** first, then set a target a little above what you want to feel. Skip it for competitive games.
-
 ## Gaming settings
 
-At the end of the Games tab, in **Automatic profiles** and **Save backups**:
+These settings sit where they are used:
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Automatic game profiles** | Deck notices a game, applies its settings and restores them afterwards. Off: nothing switches automatically. | On |
-| **Never suggest closing** | Apps you told Apps to close never to suggest. Click one to allow it again. | Empty |
-| **Back up game saves**, **Size limit**, **Backups kept** | See [Save backups](#save-backups). | Off, 500 MB, 10 |
-| **Not games**, **Built-in list** | See [Programs that aren't games](#programs-that-arent-games). | |
+| **Automatic game profiles** (on the **Default profile**'s banner) | Deck notices a game, applies its settings and restores them afterwards. Off: nothing switches automatically. | On |
+| **Never suggest closing** (a line at the bottom of **Running apps** on **Apps to close**, once it has an app) | Apps you told Apps to close never to suggest. Click one to allow it again. | Empty |
+| **Back up game saves**, **Size limit**, **Backups kept** (in **Save backups**, at the end of the Games tab) | See [Save backups](#save-backups). | Off, 500 MB, 10 |
+| **Not games**, **Built-in list** (in **Other game folders**, the folder button at the top of **Your games**) | See [Programs that aren't games](#programs-that-arent-games). | |
 
 Two report options sit in the gear menu of **Diagnostics › Session reports**: **Detailed after-game summary** (off; the after-game notice also lists peak temperatures, average FPS and hitches) and **Add connection quality to reports** (on; see [Network](#session-reports)). **Record Windows crash reports** is on [Crashes](crashes.md#profiles).
 

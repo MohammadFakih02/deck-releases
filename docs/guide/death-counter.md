@@ -160,7 +160,7 @@ Deck keeps daily backups of each game's history for 14 days and sets a damaged f
 
 ### Start over
 
-**Reset all death counts** wipes counts, fights, tries, sessions, records and notes for every game. Type `reset` to enable the button. Settings and learned screens stay, and a copy of the old history is kept.
+**Reset all death counts** wipes counts, fights, tries, sessions, records and notes for every game. Press **Reset…**, then type `reset` in the dialog to enable the button. Settings and learned screens stay, and a copy of the old history is kept.
 
 ## OBS text files
 

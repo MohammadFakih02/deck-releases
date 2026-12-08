@@ -33,11 +33,11 @@ At the top, a picture of a PC shows the chosen effect on its zones, with **Effec
 
 **Lighting zones** turns each zone on or off: **Board**, **ARGB 1**, **ARGB 2** and **Memory** (when the RAM's controller answers). A zone you turn off keeps what it last showed.
 
-Below: **Effects**, **Effect settings**, **Reactions**, **Lights Deck controls**, **Mouse effects** and **OpenRGB devices**.
+Below: **Effects**, **Effect settings**, **Reactions**, **Mouse effects** and **OpenRGB devices**.
 
 Lighting edits are a draft: nothing reaches the lights until you press **Apply hardware changes** in the bar at the bottom. **Discard pending changes** drops them. **Turn lights off**, **Apply mouse effect** and the display's on switch act at once.
 
-**Lights Deck controls** lists each zone with **On** or **Off** and, for ARGB 1 and ARGB 2, the number of lights (1 to 120, default 60). Count every fan and strip chained on that header, so Wave and Comet run smoothly along the whole chain.
+**Lights per header**, in the top card, sets the number of lights on ARGB 1 and ARGB 2 (1 to 120, default 60). Count every fan and strip chained on that header, so Wave and Comet run smoothly along the whole chain.
 
 Defaults: Rainbow, brightness 100 %, speed 40, color #009BDE, all zones on, OpenRGB off.
 

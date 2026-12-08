@@ -4,7 +4,7 @@ Where to find it: Hardware › CPU
 
 Switch your processor between cool and quiet and full speed with one click, and see what it is doing right now.
 
-The page has three tabs: **Profiles**, **Sensors** and **Cores**. Related pages: [GPU](gpu.md) (graphics card profiles work the same way), [Fans](fans.md), [Game profiles](gaming.md) (a CPU profile per game) and [Sensors](sensors.md).
+The page has no tabs. Per-core clock, load and temperature are on [Sensors](sensors.md). Related pages: [GPU](gpu.md) (graphics card profiles work the same way), [Fans](fans.md), [Game profiles](gaming.md) (a CPU profile per game) and [Sensors](sensors.md).
 
 ## How CPU profiles work
 
@@ -76,7 +76,6 @@ Five ready-made modes, the same on every PC. The names mean the same as on [GPU]
 
 - Modes can't be edited or deleted, but you can give one a shortcut key and desktop or Start menu shortcuts.
 - Modes appear wherever profiles do: the tray, the phone, Game profiles and battery switching.
-- The eye button in the heading hides the modes (**Hide built-in modes** / **Show built-in modes**). The CPU and GPU pages remember this separately.
 - Power limits need an Intel CPU and administrator. Otherwise the mode applies the plan values and Windows' power mode.
 
 ## The profile editor
@@ -131,9 +130,9 @@ Rarely needed: wrong values can make the PC hot, slow or unstable.
 
 The editor warns when the speed limit stops the overclock from taking effect, or when the clock floor is above the cap (the cap wins).
 
-## The Sensors tab
+## Asked and measured
 
-Tiles for **Load**, **Temperature** (with a **Normal**, **Warm** or **Hot** chip: warm from 80 °C, hot from 90 °C) and **Power**, then a live chart and:
+At the bottom of the page: what the active profile asked for and what the CPU does. The load, temperature and power tiles and their chart are on [Sensors](sensors.md) (PC status); **CPU sensors** opens them.
 
 - **Measured now**: the clock of the fastest core and **Power used** against the limit in force ("65 W · 125 W burst" when the two differ), with **Set by the active profile** or **Set by your motherboard**, the clock asked for and what holds the CPU back.
 - **Held at the power limit** shows when load is at least 60 % and power at least 95 % of the limit: the CPU would clock higher with more power.
@@ -141,11 +140,6 @@ Tiles for **Load**, **Temperature** (with a **Normal**, **Warm** or **Hot** chip
 - **Asked and measured**: the last applied limits next to the value read back, each **Verified**, **Changed by the hardware**, **Not taken** or **Not confirmed**.
 
 A line under the tabs names a running vendor program (such as Armoury Crate) that can reset Deck's power limits, with **Pause** for this session. **Start again** (or restarting the PC) brings it back. Pause is refused while a game runs.
-
-## The Cores tab
-
-- **Core sensors**: clock, load and temperature per core (P = performance, E = efficient), and a heat strip with one cell per core. Needs administrator. AMD CPUs report one package temperature.
-- A chart of clock, temperature, load or power over the last minute, with **now**, **min** and **max**.
 
 ## Settings for CPU profiles
 

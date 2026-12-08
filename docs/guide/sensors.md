@@ -16,12 +16,14 @@ Related: [Performance overlay](overlay.md) (sensors over a game), [Alerts](alert
 
 ## The All sensors tab
 
-**Left:** one button per device (CPU, GPU, Motherboard, Memory, each drive and network adapter) with how hot and how busy it is. **Find a sensor…** searches every device at once; Esc clears it.
+**Left:** one button per device (CPU, GPU, Motherboard, Memory, each drive and network adapter) with its main reading. **Find a sensor…** searches every device at once; Esc clears it.
 
-**Right:** the chosen device's sensors, grouped under **Temperatures**, **Power**, **Load**, **Voltages** and so on, with **Current**, **Lowest**, **Average** and **Highest**.
+**Right:** up to three tiles for the chosen device (**Load**, **Temperature**, **Power**, or what the device has), each with the last five minutes and low, average and high. Under them one chart of the last five minutes; its switch picks **Load**, **Temperature**, **Power**, **Clock** or **Voltage**.
+
+Then the table of the device's sensors with **Now**, **Lowest**, **Average** and **Highest**, in groups (**Temperatures**, **Power**, **Load**, **Voltages** and so on). **Temperatures** is open; click a group's name to open or close it.
 
 - Per-core and per-fan sensors are one table, **Cores** or **Fans**. **Current** and **Range** choose the figures.
-- Temperatures get a **Normal**, **Warm** or **Hot** chip:
+- Temperatures are marked **Warm** or **Hot**:
 
 | Part | Warm from | Hot from |
 | --- | --- | --- |
@@ -37,7 +39,7 @@ Related: [Performance overlay](overlay.md) (sensors over a game), [Alerts](alert
 
 ### Heat check
 
-Above the table, **Heat check** points out what the CPU and GPU sensors suggest:
+Under the chart, **Heat check** points out what the CPU and GPU sensors suggest:
 
 - **Seen**: the hardware reported a limit was reached (heat, power or clock).
 - **Possible**: a pattern that often means heat is holding the part back, for example a clock well below its peak at high load near the temperature limit. Not proof.
@@ -63,14 +65,10 @@ Live graphs, refreshed every second. **Charts** and **Table** switch between the
 
 | Panel | What it shows |
 | --- | --- |
-| **Temperatures** | A small graph for the CPU, the GPU and each motherboard temperature. |
-| Temperature · 5 min | CPU and GPU temperature, with now, min and max. |
-| **Load % · 5 min** | CPU and GPU load. |
-| **Power W · 5 min** | CPU package and graphics card power. Shows what a power limit or undervolt really changed. |
+| **Live chart** | One chart of the last five minutes for the CPU and the GPU. Its switch picks **Temperature** (with a small graph for each motherboard temperature), **Load**, **Power** (shows what a power limit or undervolt really changed) or **Clock** (the GPU core clock since you opened the tab). |
 | **History** | A day, week or month of CPU and GPU temperature, load or power. Collected only while Deck runs. |
-| **Frametimes** | Each frame's time, average FPS, 1 % and 0.1 % lows, for the game RivaTuner draws in. The lows show stutter the average hides. |
-| **GPU clock MHz · this visit** | The GPU core clock since you opened the tab. |
-| **Fan speeds** | One graph per fan that reports a speed. **Show unused connectors** lists the rest. |
+| **Frame times (ms)** | Closed until you click it. Each frame's time, average FPS, 1 % and 0.1 % lows, for the game RivaTuner draws in. The lows show stutter the average hides. |
+| **Fan speeds (rpm)** | Closed until you click it. One graph per fan that reports a speed. **Show unused connectors** lists the rest. |
 
 ## The Alerts tab
 

@@ -27,7 +27,6 @@ The band at the top shows the game screen with your overlay drawn in place, and 
 - **Show overlay**: the main switch, off by default.
 - The game's FPS in large figures, or the state: **Overlay off**, **Waiting for a game**, **RivaTuner stopped** or **Not installed**.
 - **Install RivaTuner** or **Start RivaTuner** when needed.
-- Tiles for **Sensors** shown, **Lines** (**Text box full** when RivaTuner cut lines) and **Updates**.
 - RivaTuner health chips: **Slot free** or **No free text slot**, **Frames flowing**, **No game** or **No frames for N s**.
 - A chip for each running vendor app that can reset Deck's settings (iCUE, G HUB, Armoury Crate), with a Pause button (such as "Pause G HUB") for this session and **Start again** to bring it back.
 
@@ -44,7 +43,6 @@ What the overlay shows and in what order.
 Click a sensor (or its line in the preview) to open it on the right. The panel shows its value now (or **No data yet**) and:
 
 - **This sensor**: **Order** (move up, down, **Top**, **Bottom**), **Line** (**Share a line…** or **Own line**) and **Warning** (its limit, with a link to Look).
-- **Shared by every sensor** (or every sensor of its part, with **A color per part** on): its **Color** and **Unit**.
 
 Drag the grip to reorder. To change several at once:
 
@@ -97,11 +95,14 @@ The **Frame time graph** card (under the selected sensor) draws every frame's ti
 
 ## Format tab
 
-How the lines are laid out.
+How the lines are laid out, and where the overlay sits.
 
 | Setting | What it does | Default |
 |---|---|---|
 | Arrangement | **Grouped** (a line per part, like Afterburner), **List** (a line per sensor) or **One line** (all in a row). | Grouped |
+| **Corner** | **Top left**, **Top right**, **Bottom left** or **Bottom right**. Pick one clear of the game's map and HUD. You can also click a corner of the preview at the top of the page. | Top right |
+| **From the side**, **From the top or bottom** | Distance from the edges, 1 to 600 px. | 1 px |
+| **Shrink to fit the screen** | For long overlays on small screens. | Off |
 | **Labels** | GPU, CPU, FPS before the numbers. | On |
 | **Line up the values** | Numbers start in one column. | On |
 | **Tidy columns** | A fixed width per sensor, so lines don't jump when a number grows (9 to 10). Best with a monospace font. | Off |
@@ -115,13 +116,10 @@ How the lines are laid out.
 
 ## Look tab
 
-### Position and text
+### Text
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Corner** | **Top left**, **Top right**, **Bottom left** or **Bottom right**. Pick one clear of the game's map and HUD. | Top right |
-| **From the side**, **From the top or bottom** | Distance from the edges, 1 to 600 px. | 1 px |
-| **Shrink to fit the screen** | For long overlays on small screens. | Off |
 | **Text size** | 1 to 8. Bigger on 4K or a TV, smaller on a laptop. | 2 |
 | **Font** and **Bold** | Any installed font, suggested overlay fonts first. Monospace fonts keep numbers still. RivaTuner can't draw most non-Latin text. | Unispace |
 | **Shadow** | Keeps letters readable. | On |
@@ -132,7 +130,6 @@ How the lines are laid out.
 Seven color sets: **Classic**, **By part**, **Ice**, **Neon**, **Matrix**, **Sunset** and **Mono**. Below them, one tile per color (**Labels**, **Numbers**, **Warm**, **Hot**), each with a reset button, and three switches:
 
 - **A color per part**: GPU, CPU, memory, framerate and other lines each get their own color. **Color the numbers too** colors the numbers as well as the labels.
-- **Color by load and heat**: numbers turn warm from 70 % load and hot from 90 %, and warm near a temperature limit and hot past it.
 
 ### Turn red when…
 
@@ -141,7 +138,7 @@ Seven color sets: **Classic**, **By part**, **Ice**, **Neon**, **Matrix**, **Sun
 | **Highlight limits** | A number turns hot when a temperature reaches its limit, or the framerate falls below yours. | On |
 | **GPU temperature**, **CPU temperature** | The limits (GPU 60 to 100 °C, CPU 60 to 105 °C). | 85 °C, 90 °C |
 | **Framerate under** | 0 is off. | Off |
-| **Load** | GPU and CPU load, warm from 70 % and hot from 90 %; the same switch as **Color by load and heat**. | Off |
+| **Color by load** | GPU and CPU load turn warm from 70 % and hot from 90 %. | Off |
 
 ## Behavior tab
 
@@ -176,7 +173,7 @@ RivaTuner can hold every game to a maximum frame rate. Set the limit in Game pro
 ## Recommended setup
 
 - First time: turn on **Show overlay**, let Deck install RivaTuner, then pick **Essentials** or **One line**.
-- Chasing stutter: **Smoothness**, **Color by load and heat** on, and **Reset averages** on a key.
+- Chasing stutter: **Smoothness**, **Color by load** on, and **Reset averages** on a key.
 - FPS in session reports without an overlay: turn on **Start RivaTuner with Deck** and leave the overlay off.
 - Laptops and small screens: **One line** and **Shrink to fit the screen**.
 - 4K or TV: **Text size** 3 or 4 and the dark box.
