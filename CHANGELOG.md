@@ -2,6 +2,12 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.3.1 — 2026-12-08
+- Saving: a save that another program blocks for a moment (a backup or antivirus reading the same file) now waits up to a second for it instead of half a second, and no longer rewrites the whole file on each try. If the save still cannot land, Deck's log names the program that held the file (looked up only when no game is in front).
+- The search box's clear button is easier to hit: a press anywhere at the box's right end clears the search (before, a press on the button's top edge, its corners or the space beside it did nothing), and the button is a true circle instead of an oval.
+- Mic › High quality: if Deck closes while the High quality model is still being freed, the next start keeps High quality off instead of forgetting it; a crash while Deck reads the download's files is no longer blamed on High quality; a model replaced while the voice engine was busy is freed later instead of being left in memory.
+
+
 ## 5.3.0 — 2026-12-08
 - Mic: the **Noise suppression** stage has **High quality** (off by default), a larger model (DPDFNet) downloaded only when you press **Download (10 MB)**, never part of the setup, with a progress bar, **Cancel** and **Remove download**. It adds about 40 ms of voice delay and more CPU, runs only while Deck has VB-CABLE to itself, and hands back to normal noise suppression whenever it can't run (too slow, shared cable, processor without AVX2, failed download). Cancel leaves nothing of the download behind, and the delay shown on the Mic page includes High quality's.
 - The search box shows one thin accent edge while typing (no outer glow) and a small round clear button.
