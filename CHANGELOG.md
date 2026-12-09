@@ -2,6 +2,10 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 5.3.2 — 2026-12-09
+- Mic › High quality: closing Deck while the High quality model is still being read from disk no longer makes the next start say "Deck ended unexpectedly while High quality was on".
+- Buttons now click when pressed right at their edge: a press on the top or side rim of a button, tab, chip, dropdown, the Deck bar or the volume and now-playing pop-ups used to do nothing, because the button's press look moved it from under the pointer. Nothing looks different.
+
 ## 5.3.1 — 2026-12-08
 - Saving: a save that another program blocks for a moment (a backup or antivirus reading the same file) now waits up to a second for it instead of half a second, and no longer rewrites the whole file on each try. If the save still cannot land, Deck's log names the program that held the file (looked up only when no game is in front).
 - The search box's clear button is easier to hit: a press anywhere at the box's right end clears the search (before, a press on the button's top edge, its corners or the space beside it did nothing), and the button is a true circle instead of an oval.
