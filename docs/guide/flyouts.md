@@ -25,7 +25,7 @@ The main switch for song cards: title, artist and cover when the song changes, w
 |---|---|---|
 | **When you skip** | Show the card when you skip, from any key, player, phone or controller. | On |
 | **When the next song starts** | Show the card when a song ends and the next starts. | On |
-| **Show volume with music** | **Separate**, **Above**, **Below** or **One card**. One card puts a thin volume bar under the song (drag, scroll or click the speaker to mute). | Separate |
+| **Show volume with music** | **Separate**, **Above**, **Below** or **One card**. One card puts a thin volume bar under the song (drag, scroll or click the speaker to mute). With the New style, Separate also puts that bar on the song card, beside the separate volume pop-up; with Classic it stays on One card only. | Separate |
 | **Player's own volume** | A slider for the player app's level in the Windows volume mixer. Hidden if Windows can't identify the player safely. | Off |
 | **Media keys always reach the player** | Sends play, next, previous and stop straight to the player, so a window in front can't catch them. Other programs stop receiving these keys. | Off |
 | **New song stays for** | 1 to 30 seconds. | 5 s |
@@ -64,6 +64,7 @@ Choose which players can show song cards. An open player appears here with what 
 | Position | Pick a spot on the screen picture: top or bottom, left, middle or right. Pop-ups appear on the monitor with the window you're using. | Top right |
 | **Over games and fullscreen** | **Card** (clicks pass to the game), **Overlay text** (the song as text in the [Performance overlay](overlay.md), which must be on) or **Nothing**. | Card |
 | **Hide after the pointer leaves** | 0.5 to 10 seconds. | 1.5 s |
+| **Style** (in **Look**) | **New** (glass cards, cover buttons on the song card, a slower fade and grow) or **Classic** (the solid cards of 5.3.2 with their quick slide). Applies to every pop-up, including the cards drawn over games and the battery card. | New |
 
 - In exclusive fullscreen, cards may be hidden; with the Performance overlay on, the song also shows there.
 - Overlay text can't draw most non-Latin text (Japanese, for example). Use Card for those songs.

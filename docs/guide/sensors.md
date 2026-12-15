@@ -52,7 +52,7 @@ When nothing stands out it says **Nothing unusual: temperatures and clocks look 
 | Device | Source | Good to know |
 | --- | --- | --- |
 | CPU | Its own sensors and energy counters, through Deck's hardware driver | Package temperature is the one fans and alerts use. AMD reports one package value, not one per core. Power is the CPU's own estimate. Voltage is what the CPU asks for. |
-| GPU | The graphics driver (NVIDIA or AMD) | GPU fan is the requested percent, not RPM. Graphics from other makers may show fewer sensors. |
+| GPU | The graphics driver (NVIDIA or AMD) | GPU fan is the requested percent, not RPM. On NVIDIA cards the hot spot and memory temperatures and the core voltage come from the driver's NvAPI, and a row appears only when the card reports it. Graphics from other makers may show fewer sensors. |
 | Cooler (AIO) | [liquidctl](https://github.com/liquidctl/liquidctl), if you install it in `C:\Program Files\liquidctl\` | Pump, liquid temperature and the cooler's fans. Close the maker's app if the cooler doesn't answer. |
 | Motherboard | The board's monitoring chip, through the driver | Names come from the chip. Voltages can be off by a few percent. |
 | Memory, drives, network | Windows | Not every drive reports a temperature. |
