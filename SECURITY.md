@@ -162,6 +162,18 @@ These are not security boundaries, but they protect the PC when something goes w
 - **RustDesk's password** is briefly visible on RustDesk's own command line, since it takes no
   other way in.
 
+### What Deck exposes (live check)
+
+The command `exposes_report` (`src-tauri/src/exposes.rs`) lists, read only:
+- **Listening ports of Deck's own process** (TCP and UDP, from Windows' connection tables), each marked Ok when Deck planned it (phone remote while it is on, share links while one is open, PC-to-PC transfer and Claude Code sync ports, their discovery UDP ports) and "Look at this" when not.
+- **Firewall rules** that allow Deck's program in (read from the firewall policy in the registry). Deck's own two rules are Ok; any other rule for Deck's program is Look.
+- **Scheduled tasks** in the `\Deck\` task folder. If Windows will not let Deck read that folder (needs administrator) the row says Unknown instead of guessing.
+- **Services** whose program sits in Deck's folder. Deck installs none, so any is Look.
+
+It writes nothing and starts no program (a test fails if the file gains a write or a launch call). The tests run on made-up tables: remote off shows no phone listener, a share link adds and removes its row, an unexpected socket is Look, an unreadable task folder is Unknown.
+
+Settings > About shows it. Not done: PawnIO/seal/secrets rows, paired-device ages (X-07), and the "What Deck contacts" outbound list. Live run on a real PC is Gated.
+
 ### Changing something here
 
 - **A new network-reachable action** goes into the caller's allow-list (`remote::handle`, the beam

@@ -2,6 +2,50 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## Unreleased
+
+## 5.5.0 — 2026-12-16
+- Removed: the user guide and its links in search and Settings > About.
+- Windows tweaks: the Automatic / On / Off choice on Gaming rows is no longer cut off at the right ("Off" showed as "O").
+- App updates: the "Scoop" title no longer breaks mid-word in a narrow window.
+- Fans: "Last measured" shows the date as "Dec 13, 2026" and no longer breaks inside the year.
+- GPU profiles: built-in mode descriptions say "core 630 MHz at most", so the core speed is no longer read as the memory speed.
+- Layout (narrow window): the "Asked and measured" table on CPU, GPU and Fans shows each value with its label instead of losing its headers; the Death counter chip, share links, Network spike causes, process findings, workspace tile names, overlay switch rows and the release notes (now with a fade at the bottom) no longer cut text or leave a label far from its control.
+- Switches: no "On" / "Off" or "Shown" word beside a switch any more (Audio device list, Controller overlay, Keep awake, Phone connection, Files clean up, Features, Windows tweaks and Taskbar rows, Home Keep awake); "Back to default" no longer repeats the default in brackets.
+- Numbers: temperatures and percentages are written without a space ("65°C", "40%") everywhere; other units keep the space; durations in settings read "30 s", "5 min", "2 h"; the Death counter drops "0 min" from whole hours.
+- Tabs: no counts on tab rows any more (Games and Apps to close, Clipboard, Overlay items, PC to PC Transfers, Phone, Disk tools, the Timers badge is now a "Running" dot).
+- Buttons: Reset, Restore, Discard, Forget, Delete, Clear and Keep name what they act on ("Forget screen", "Reset stopwatch", "Restore fan settings now", "Delete profile", "Keep fan settings", "Create profile"); the settings card "Reset" is now "Artwork".
+- Wording: lines of three or more facts use commas instead of middle dots (chart readouts, fan and network messages, Programs, Transfer, Drive speed test, Game bar hint); a middle dot joins two facts at most.
+- Wording: in-progress text says "Checking…" instead of "Reading…"; device states say "Connected" / "Not connected"; short names use "&" ("Pairing & network"); no ALL CAPS on device names, group headers and process groups; "Readings" is gone from empty states.
+- GPU profiles: one name for the speed test ("Measure mode speeds"); CPU table says "Asked"; Apps on battery says "Estimated".
+- HyperX Cloud III Wireless: a headset that is in use but does not answer Deck's battery question is no longer shown as asleep. Deck now also takes the battery level the headset sends by itself, and the log says why when a headset stops answering.
+- HyperX: Deck now also asks the newer Cloud III Wireless dongles and the Cloud II Core Wireless for their battery (same protocol as the Cloud III; not yet tested on those headsets).
+- Razer: battery for newer wireless mice (DeathAdder V4 Pro, Viper V4 Pro, Basilisk V4 Pro, Viper V3 HyperSpeed and Pro SE, DeathAdder V3 HyperSpeed, Basilisk V3 Pro 35K, Naga V2 HyperSpeed, Pro Click V2 Vertical). Same request as the Razer mice Deck already reads; not yet tested on these models.
+- SteelSeries: battery for the Arctis Nova 5, 5X, 3P Wireless and 3X (not yet tested on these headsets).
+- DualShock 4: a level the controller does not define is no longer shown as a full battery.
+- Device batteries: the copyable device report also lists each device's state as Deck shows it (level, low-warning state, a charged notice held for a game, a summary of its recent history) and the tray and taskbar choices. Still no names, addresses, serial numbers or paths.
+- Support report: starts with "Does it work on this PC": one line each for fans, processor, graphics, lighting, mouse, headset and controller saying whether Deck reads and controls it and, if not, why, with that area's warnings and errors this run. It also now includes the device battery report (model ids and what each device answered; no names or serial numbers).
+- Device batteries: the 24-hour battery history shows a dashed line to the estimated empty time while a device is in use.
+- Processes: committed memory (what programs have been promised, against the limit) under Memory in use, amber near the limit; cached and Windows' own memory in its tooltip.
+- Processes: a selected program shows the graphics memory it holds (GPU memory), next to its GPU share.
+- Device batteries: tray icons and the taskbar widget turn amber in the 10 points above a device's low level, before they turn red. Green, amber and red win over the Clock Contrast colour; "Color by level" switches the amber off.
+- Processes: "End process" checks that the process is still the one in the list (same start time), so a program that reused the number is never ended by mistake.
+- Processes: the list keeps its order while the Columns menu is open.
+- Controls: buttons that carry a hover label show the hand cursor again; the app outputs grid fades a choice that cannot be picked; the PC status tiles and the tweak choices react to the pointer.
+- Music pop-up: it no longer appears over the browser when the tab that is playing is the one you are looking at.
+- The glowing edge that follows the pointer now appears on the cards of every page. Before, pages such as Connections, Windows tweaks, Crashes and the CPU profile cards had none.
+- PC status › Power use: the Power supply box is wide enough for every rating ("80 PLUS Platinum" was cut off).
+- Settings › Notifications: the links to Temp alerts and Breaks say On or Off again when Deck knows it.
+- Crash guard: shutting down, restarting or signing out of Windows no longer makes Deck hold your startup CPU or GPU profile back at the next start. Only a crash, or closing Deck by hand before the restart, still does. If a profile is already held, apply it once.
+- Home › CPU & GPU profiles: with no profile applied (for example when the crash guard held the startup profile back) the list now says **No profile** instead of showing the first profile's name.
+- Virtual display: choosing Always or No monitor no longer turns the display off and on again by itself. Deck now makes one change at a time, and with a monitor attached it leaves a running virtual display alone.
+- The New or Classic pop-up style moved from the Placement tab to the Music tab's Look section, beside the song card's opacity.
+- Device batteries: a Logitech mouse on a receiver that was asleep or not linked when it was first asked is read as soon as its receiver reports the link coming up, instead of at the next 5-minute ask. This works when the receiver sends that notice (Deck does not switch it on); otherwise the 5-minute ask stays.
+- Search boxes (Apps, Games, Audio, the top bar): the focus ring goes around the whole box, not the text inside it, and leaves the box when its clear button has focus. Filter chips: their count sits in a small badge and a chosen chip has a full accent edge.
+- GPU and other tuning pages: the light that follows the pointer along a card edge only lights cards that have a visible frame, so flat sections get no stray partial lines; the Top speed note is a plain box.
+- This PC > This week: tiles keep even 16 px padding, values stay inside the frame, and the tiles stack in one column when the card is narrow.
+- Sensors > Alerts: two columns, Alert rules on the left and the other cards on the right (Sensor logging moves under Alert rules while there are no custom alerts), so no tall empty space under one column and cards stay put as rules are edited; a rule's Then switches go one per line when the card is narrow, spaced like the rows beside them; the sensor picker gets its own line so long sensor names show, and slider labels with a help mark stay on one line.
+
 ## 5.4.0 — 2026-12-15
 - Selected rows on Sensors, Clipboard, Startup, Apps, Connections, FPS drops and the drive picker now look like every other selected row (left bar and soft tint); the search boxes and mode rows show one focus ring instead of two, scroll bars match the rest of the app, and disabled tick boxes and radios look dimmed again.
 - More refused values are explained right under their field and kept when the page redraws, instead of in a message elsewhere: the custom target FPS, the free space needed in Make room, the app and actions of the clipboard plain-text and clean-up lists, the app of a window zone rule, equalizer profile name, pasted text and delete pick, the undo date in Tweaks, the game name when adding a game to ping, a part or item left unpicked in setup export/restore, empty-folder and broken-shortcut clean-up and drive copy, and the death counter's OBS folder.
@@ -17,6 +61,8 @@ All notable changes to Deck. Setups for each version are on the [Releases](https
 - A value Deck can't use is now explained right under its field instead of being dropped without a word or sent to an error message far away: the per-game frame rate limit ("Other…"), names for saved filters, fan curves and boss fights, Keep awake's minutes, the clipboard group name (also a name Deck refuses, such as Today), and the electricity price and power supply watts. On the clipboard, electricity and power supply fields the reason also stays when the page refreshes, and a refused number keeps its reason even after another field there is saved.
 - Power › Timers: a cancelled or dismissed timer leaves the Timer timeline at once; after the last timer went, it stayed there until the page was reopened.
 - Death counter: "Pick another" for the death screen says why it is greyed out (frames are kept only when a death is counted with +1).
+- Music pop-up: a new look at every size (big cover with glass previous/play/next, full-width title, a seek bar with times, master and app volume on one line), one solid glass style for the whole card. It opens and closes with a smooth fade and grow, waits up to a second for the song's length so the seek bar is there from the start, hides the seek bar when the player gives no length, and keeps it after you drag it.
+- Music pop-up › Look › **Style**: **New** or **Classic** (the wide card from before). The card drawn over games follows the same choice.
 - Music pop-up: scrolling short-video feeds (YouTube Shorts, TikTok) in a browser no longer pop the card at all; pausing them or a skip key still shows it, and music and playlists pop up as before; a card already showing "Next up" for a browser video now always changes to the song (it could stay blank). Taking a screenshot no longer swaps in the over-games card.
 - Music pop-up: the seek bar can be dragged while a browser video plays (before, only while paused), its fill keeps round ends, and the play button no longer ends up off-centre after the pointer leaves it.
 - Volume, mic and device pop-ups (New style): the same glass style with glass icons, a little shorter. In both styles a pop-up starts its entrance only once its own window is on screen, so the entrance is never spent while hidden.
