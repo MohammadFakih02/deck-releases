@@ -2,7 +2,417 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
-## Unreleased
+## 6.0.0 — 2026-12-20
+
+- Cancelling a startup analysis or game server ping now discards results that arrive just as you cancel.
+
+- Audio → Mic and Soundboard share **Listen on**. If your saved headphones disconnect, you can choose a replacement on either page without changing what goes to voice chat. Mic keeps the visualizer and listening controls on the right and gives Windows mute its own button.
+- Voice setup shows which input to choose in Discord and what still needs attention. If you use Deck as your Windows mic, Deck waits for your mic and VB-CABLE at startup and respects changes you make while it waits.
+- Deck can open over the ChatGPT desktop app even when its window fills the monitor.
+- On Android, open Sound → Soundboard to play sounds from your PC on a full page of pads. Filter favorites, search, change pad size or stop all sounds from the same page.
+
+- Hardware → Crashes now separates apps that closed, apps that froze and Windows kernel reports. See what Windows recorded, compare repeat incidents and follow a suggested next check. App and module names stay out of copied reports.
+- Session reports distinguish game crashes from Windows restarts. An unrelated app crash or corrected hardware error no longer flags the game. After a restart, profile history uses evidence from before the reboot.
+- Game profiles now show the running session and the profile you’re editing in one banner. Select the running game’s name to return to its profile.
+- If RivaTuner is sending frames but the overlay is missing, choose “Can’t see the overlay?” in Performance overlay to use Deck for that game. Deck asks before switching.
+- Home shows a dot for zero network traffic and a gap when a reading is missing. Dismissed countdowns stop accepting clicks as soon as they start to close.
+
+- Session reports can use Deck’s own frame timings when RivaTuner has no frame times for the game. This requires administrator access and a supported game.
+- Resize Home tiles with a single size menu. Find Fit to screen under Edit Home → More. Each layout keeps its own choice.
+- Reduced repeated work when updating sensors and the sidebar or waiting for a keyboard shortcut.
+
+- Made dropdown outlines, audio levels, status labels and Home game menus easier to read in light themes. Kept titles readable while artwork loads and gave long options more room.
+- Cleanup shows Back to categories only when the list and details stack. Settings page selections and secondary buttons in Connections now follow the shared styles.
+- Fixed a button glow and bounce that could jump to a different action during a refresh.
+- Fixed small battery chart labels, LCD selection targets and Mixer slider width on PCs without app routing.
+- Improved keyboard focus, Home widget movement and notification countdowns with reduced motion.
+- Home can fit a layout to the window or keep normal scrolling. Each layout remembers the choice. Edit Home now offers a searchable tile library with resizable previews, 22 more size choices and two spacing options.
+- Aligned PC status gauges and readings when only some sensors show temperature alerts.
+- Added optional Home setup. Choose what you want to do, adjust the suggested pages and keep your layout, or skip to the default Home. You can reopen setup and the Home guide in Settings.
+- Fixed a case where a session lost frame times when the overlay followed another app. Reports now explain missing readings and distinguish an average FPS reading from the frame times needed to detect stutters.
+- Names for new League of Legends matches no longer include the confusing Windows “Client” suffix.
+- Keep a resumed phone upload from being removed during cleanup of old transfers.
+- Match the corners of Activity, pin, close and search fields to the other Orbit controls. Removed list items stop accepting keyboard focus as soon as they start to fade.
+- Keep Home artwork visible through live refreshes. Retry failed frame limit checks, keep older requests from disabling Game profiles and use the same order for both Project sync choices.
+- Restore the Windows tweaks preview and keep window controls aligned on narrow pages. Switch CPU and GPU charts directly in Overview. Phone and transfer controls now use the shared styles.
+- Show when traffic evidence is unavailable during lag recording. Keep available ping readings visible.
+- Reach Soundboard playback controls earlier by keyboard, see a response on every pad strike and hear fewer repeated status announcements. Keep Mixer warnings readable and search focus consistent. Undo overlay presets without overwriting newer edits.
+- Compare available FPS and 1% lows against a saved target in protected games. Automatic Target FPS adjustments stay paused.
+- Fix stale Store completion labels, interrupted snapping, remembered tabs, stacked battery indicators, virtual display switching and gaps in Home network history. Keep unreadable overlay profiles intact.
+- Restore targets the CPU trial you reviewed. An outside plan switch takes precedence. CPU power checks now cover both sustained and burst limits and stop repeated retries.
+- Recheck GPU identity before writes, report unavailable controls and keep failed resets visible. Protect OpenRGB recovery data when a read fails or a different backup appears.
+- Ignore stale screen fitting replies and repeated phone commands. Check uploaded files for same-size edits before confirming a previous transfer.
+- Protect local changes during Project sync and preserve the original recovery copy across interrupted restores.
+- Check the reviewed schedule on phone actions and show the destination for launcher Undo. Confirm the desktop account and exact scheduled task target during setup.
+- Minimum CPU clock recovery checks the original plan and saved battery and plugged-in values. A failed restore keeps the backup for retry.
+- A rejected game fan or lighting preset can no longer leave recovery instructions for unrelated audio or display settings.
+- Deck checks that the recovery worker started and no longer treats a failed wait as a crash. Fan control stays stopped if the controller or channel list changes during recovery.
+- Sync now rechecks cloud pieces even when the source is unchanged. Restore limits the entire recovery snapshot to 128 MB before writing any changes. Deck checks the backup size before loading it at startup.
+- Search settings drops a power plan confirmation if you leave the page or run another saved action in that window.
+- Bulk uninstall stops for an unfinished review. Deck ignores pre-existing launcher processes and checks the selected Windows registration before reporting removal.
+- Cleanup checks file identity on the deletion handle. Keep checks the live display mode again. Scheduled power actions recheck watched folders and wait when a reading is missing.
+- End task now checks and ends the same Windows process. Deck stops desktop app removal if it cannot save recovery details. Undo checks for late changes to registry and DirectX values.
+- Project sync checks the contents and source details before listing a new version. Phone transfers report an unreadable partial file instead of restarting at zero.
+- Phone controls now disconnect on stalled screen or controller writes. Browser pointer moves stop after reconnect. Android and web ignore opposite display replies while a change is pending.
+- Game rules retry when current settings are temporarily unreadable. Game mode saves power plan recovery before applying a CPU profile, including interruptions between profiles.
+- Game profiles now hide stale live readings after process changes. Session reports ignore outdated stop requests and late coverage updates. Target FPS counts the full age of each reading.
+- Audio recovery now keeps pending Chat mix levels and phone speaker restores through failed writes. App routing checks every active session and playback Undo preserves later manual selections.
+- Screen sharing now stops linked sound if its connection drops and starts it again with the replacement stream. Independent phone speaker playback stays separate.
+- Mixer Undo restores separate playback roles. Voice and phone mic recovery keeps unavailable inputs for retry. Game exit and Windows power-plan Undo verify restoration. Paste stack and Activity reject stale actions.
+- Wake on LAN now lets you choose a sender when several adapters are available. Deck checks the selected network again before sending.
+- PC transfers now show package IDs before installation. A failed WinGet lookup no longer starts an install, and cancelling an installer stops the remaining batch.
+- PC transfers reject incomplete projects and check resumed files against available fingerprints. Changing sharing access closes active folder requests.
+- This PC clears outdated hardware access claims after failed checks and restores them after a successful retry. Copied storage details match the displayed readings, and long device names wrap.
+- Copy & verify stops when physical drive mappings are incomplete or change during scanning. It reports copied bytes and verified files separately and ignores late Cancel clicks from previous copies.
+- Drive speed tests show processed bytes. A delayed Cancel cannot interrupt a replacement test, and a failed save leaves previous results intact.
+- Drive temperature warnings now wait for a cooler reading before repeating. Health comparisons also check model and capacity when a disk number gets reused.
+- A late Cancel click from an earlier speed or busy-line test can no longer stop the next test.
+- Data per app keeps uncertain traffic in Other. Lag spikes no longer names a replacement process just because it reused the same Windows process ID.
+- Removing a duplicate custom game server keeps pins attached to the surviving entries after reload.
+- Connection status drops stale public addresses when the outgoing network changes. Interrupted pings no longer leave old results in the current chart.
+- The controller overlay reads battery levels from the active Xbox input slot. Undo keeps newer overlay edits.
+- Backups reject stale selections. If a restore fails, Deck reports incomplete cleanup and keeps trying to recover the other files it wrote.
+- This PC explains hardware limits and distinguishes cached free space from sensor readings.
+- Controller overlay highlights now follow each keyboard and mouse separately. Unplugging a device clears its highlights.
+- Search returns to the same result after a provider refresh. A stale saved-action preview cannot run after navigation. Deck Bar cancels queued actions on timeout, checks focus ownership and honors reduced motion on toggles.
+- Clipboard pins and groups now stay unchanged on failed saves. Expired queue entries are skipped, partial automatic paste reports an interruption, and snippets stop when required clipboard text is unavailable.
+- Wide flyouts stay within the work area. Device tray icons and menus retry failed updates. Death counter tray actions reject a changed game, count or boss list.
+- Fixed color picker rounding and stale copies, invalidated outdated Explorer confirmations, refreshed clock screen bounds after a pause and limited queued notifications to visible space.
+- Music flyouts no longer treat frozen player timestamps or an expired skip as fresh skip evidence. Reopening a volume card drops queued slider edits.
+- Customize snap layouts with a live preview, split and resize zones, then save a copy. Workspace launches and restores no longer overlap, and delayed launches reuse windows that have already appeared.
+- Stop cancels soundboard clips and speech still loading. Re-add a repaired file to retry its existing pad with the original shortcut, favorite and outputs. Virtual inputs retain their Windows names.
+- Music flyouts stay quiet in skip-only mode when a player loses its timeline, switches sources or resets the timer before sending the next title. Explicit skips still work near the end.
+- Now Playing handles player switches and conflicting volume readings. EQ recovery preserves the current file when the original backup is unreadable. Mixer identifies which defaults change together.
+- Performance overlay hides stale frame times, fits long readings after resizing and keeps program exceptions protected during a move.
+- Apps to close protects standalone games and asks for a new review if an app restarts. Save protection reports unreadable backup lists and keeps existing backups when the list cannot be checked.
+- Death counter checks which event you meant to undo. Boss setup saves the bar and name together. Reset backs up boss notes with your counts and history.
+- Late detection signals no longer extend the duplicate window. Boss actions check the original fight again, and Game profiles flags uncertain installation matches.
+- Sync previews prioritize removals and conflicts. Deck reports failed sync history saves and ignores outdated command replies.
+- PC transfers distinguish a declined offer from denied file access. Reopening a shared folder ignores outdated results. Deck warns if a failed save leaves a folder shared.
+- Canceling a phone layout drag preserves Undo. Interrupted sliders no longer block browser updates. Phone screen fitting reports missing confirmation, and Android keeps valid actions on ordinary alerts.
+- Phone clipboard requests ignore late replies. Browser uploads check file contents before resuming. Browser speaker controls retire on Stop, and a stalled browser mic stops after ten seconds without sending.
+- Phone mic controls reject outdated settings. Browser Voice controls check for changed mute and processing state before acting.
+- Browser CPU and GPU profile buttons wait for the PC to confirm a selection and warn if the result is unclear.
+- Phone shortcuts expire after five seconds offline. Deck also checks queued commands when a worker becomes available, so an old shortcut cannot start after the PC queue deadline.
+- Android keeps the mic and speaker Stop controls independent, opens Mic from its permission shortcut and ignores repeated speech taps. Invalid display sizes recover on load.
+- Android checks timer extensions and replacement schedules, reconnects a stalled controller and recovers pending layout saves. File transfers check for changed contents before resuming. Older partial uploads start over once.
+- Android preserves brief gaps in individual Stats charts, clears stale alert buttons and keeps profile failures visible. Quick Panel checks the selected PC before acting. The mixer waits for the requested output. Screenshots are queued for the PC shown in the preview.
+- Android keeps the session open if saving a PC removal fails immediately. Dashboard readings age correctly after updates and show when pairing or an update is needed.
+- A failed browser scan preserves the previous saved pairing. Android retries a rejected session once and discards camera frames from before a pause. Away pairing includes Copy link.
+- Phone pairing hides old QR codes when the connection can’t be checked. Switching between home and away clears the previous link.
+- Identify follows the display picker’s order even if Windows lists monitors differently. Deck checks reported HDR and scaling values before confirming changes and explains when brightness cannot be read.
+- Close all targets the listed pins and mirrors. Display confirmation now checks the mode Windows reported before offering Keep.
+- Screen tools cancel a selection when the display changes. Pins and mirrors share an eight-window limit even during simultaneous opens. Deck checks whether windows actually closed.
+- Color picker, text capture and ruler now report clipboard failures and reject partial screen images. The ruler accepts horizontal and vertical drags. OCR distinguishes failed language checks from an empty list.
+- Fixed alert timers across quick disable and re-enable changes, protected unreadable settings and kept saved notification addresses usable. PC transfer permissions now wait for a successful save. Search rejects malformed thousands separators and decimal inputs that silently round to whole numbers.
+- Overlay shortcuts now refresh the switch. Deck checks text publication separately from game frames. Media commands expire when their player closes or Deck restarts. Calculator expressions require matching parentheses.
+- Soundboard keeps edits made during a save and ignores number keys already used by another control. Chat mix checks app membership before adding it. EQ distinguishes saved configuration from device availability. Replacement countdowns keep their Cancel action.
+- Mic tests separate silence from missing samples and let you cancel startup. A/B comparison releases delayed renewals when you let go or switch effects.
+- Microphone changes check the selected role before switching or undoing. Older device reads no longer overwrite current inputs. Input volume and boost keep the last edit and show fractional gain.
+- Mixer rechecks voice-chat routing after confirmation, keeps volume edits in order across redraws and refreshes changed artwork. Interrupted EQ drags revert. Now Playing uses the release position and cancels seeks if the bar disappears.
+- A stalled battery read clears the live warning and keeps the last known level labeled. Deck rechecks disconnected devices before forgetting them and saves quick alert changes in order.
+- Controller Test recovers after a stalled read. Retry a failed overlay preview and see when a saved monitor is unavailable. Key selections keep keyboard focus.
+- Deck Bar follows the current default microphone, recovers from stalled widgets and ties Undo to the specific boss correction. Media time updates with its progress bar.
+- Death Counter rechecks learned screens before removing them. Boss notes stay with the game where you typed them.
+- Rapid overlay exception edits keep other programs intact. Overlay previews handle long labels and separate frame statistics from current FPS.
+- Session reports keep older selections in the comparison and use measured FPS when the smoothness summary lacks an average.
+- Game profiles keep manually added copies separate and show disconnected devices. Save folder picks are checked against the current game and destination.
+- Sensors remembers the selected device on reconnect, shows GPU fan speeds, leaves graph gaps for missing readings and copies the visible table as CSV. New alert rules keep their identity through edits during saving.
+- GPU finder and Afterburner preserve results through refresh failures. Lighting retains memory zones and paused previews. Cooler picture copy protects newer edits.
+- GPU profiles keep unsupported memory speeds visible and removable. Deck warns about stale edits, missing driver confirmation and delayed readings after reset.
+- Shortcut checks no longer overwrite a newer choice after a redraw. GPU polling waits for adapter discovery before updating the graph.
+- CPU monitoring keeps power readings visible when limits disappear. Advanced respects saved single-class speed caps. New edits made during a slow trial restore stay open.
+- CPU profile drafts stay editable after an interrupted save. Deck distinguishes a refresh failure from a failed save.
+- Fans now warns when a previously detected controller is missing after restart and hides cached readings and speed controls.
+- New time rules keep the same identity when you edit a fan preset during a pending save or retry after an error.
+- Keep awake retains Windows request refresh progress through redraws. App and download watch start buttons stay hidden while their own watch runs.
+- Target FPS keeps rejected custom values ready for retry and prioritizes unresolved power restoration over routine advice.
+- Saved slowdown rows keep seconds. Focus changes and Windows events show subsecond offsets. All sensors separates interrupt and DPC time and includes uploads.
+- Session reports show partial minutes of frame readings. Shader cache trends use rates through the selected session and skip incompatible runs.
+- Game mode checks the current session again before acting on an automatic stop or Activity undo. Exit messages distinguish app launch requests from confirmed results.
+- Save backups now finish retention before allowing another save operation. A failed restore shows one persistent message in Saves.
+- Game save restore now prepares all files before replacing saves and checks for edits against the recovery copy. Saves keeps failed restore details visible.
+- Apps to close protects visible dialogs and checks the reviewed selection before closing. A failed refresh blocks closing while leaving memory cleanup available.
+- Session changes separates the CPU and GPU profiles game mode chose from later selections. It also names apps left open and explains skipped priority changes.
+- Game mode checks that the same game is still in front before starting automatically. Losing detection clears the live badge and frame readings while keeping session controls available.
+- Editing or resetting one game installation preserves shared profiles for other copies. The memory override now saves correctly. Copy from names both folders for duplicate titles and checks for changes before saving.
+- Excluding a program now takes priority over its profile for automatic game detection. Home and Gaming confirm which filename will be excluded. Unsaved picks remain available during the visit.
+- Game Profiles distinguishes duplicate installs in the picker and banner. Home asks which copy to open when the running game is ambiguous. Empty histories no longer link to a missing report.
+- Death Counter History now follows local clock changes, keeps attempts after interrupted play saves, and excludes long gaps when a game returns.
+- Death counter History separates the current fight from recent sessions and keeps Corrections reachable in narrow windows.
+- Merging boss names now combines timed attempts and wins in the counter and charts. Marking a fight as a non-boss keeps the game deaths and removes the boss victory from summaries.
+- Death counter ignores duplicate submissions while a change is pending. Corrections check the original game and history, and Undo remains available after a refusal while that history still matches.
+- Death counter retries a stalled screen reader, discards detections interrupted by a pause and clears automatic status when its source is disabled.
+- Death counter loads counts while it looks for game art. If a game switch fails, the picker returns to the last confirmed game. Late setup requests no longer interrupt another tab.
+- Performance overlay previews clear outdated FPS and avoid combining one game's frame history with another game's readings.
+- Game profiles recheck protection after launcher handoff and keep delayed start events from undoing a newer stop.
+- Target FPS flags a lower game cap, distinguishes missing readings from the last valid sample and explains when anti-cheat keeps adjustments off.
+- Pinning a session now updates other reports for the same game. Old actions cannot target a replacement timed run started in the same second. Starting a new step preserves open steps.
+- Session history keeps its last recovery copy if a full save fails. Failed renames, pins, benchmark marks and Before and After changes now report an error and revert. You can retry loading steps.
+- Timed runs preserve saved results when a start fails or another run is deleted. Comparisons keep your selection through routine refreshes, and failed history reads offer Retry.
+- Session comparisons skip empty readings and explain when too little play was recorded. Trend summaries use the median of compatible sessions and treat zero hitches on both sides as a tie.
+- A delay in Deck’s monitoring no longer makes a session look rough. The report explains the pause and still shows slowdowns recorded during gameplay.
+- Session reports now check device activity against the specific run of recurring hitches. A 90-second interval stays labeled as 90 seconds.
+- Fullscreen games remembered after switching windows now follow the same selection rules as other background games.
+- Gaming keeps track of the right process when multiple games are open and separates frame samples across restarts. The overlay distinguishes missing frame data from a closed game.
+- Session reports catch isolated long frames and sustained alternating frame times. They show the slowdown interval, separate missing readings, and compare disk activity with the run-up to each hitch.
+- The tray battery popup is more compact, distinguishes fully charged, wired and unavailable levels, and uses a higher-contrast link.
+- Search returns to the expanded list and keeps the keyboard on the selected result. Matching filenames take precedence over inferred websites.
+- Network keeps paused app history available, distinguishes unavailable checks from lost packets and reports recording or history save failures.
+- Removed the combined network test view. Search opens individual tests directly.
+- Path traces show attempts, responding hops and delayed progress. Old warnings and Stop buttons can no longer act on a replacement trace in the page.
+- Activity follows Lag while busy through upload. Open page jumps to the matching lag, speed or path test.
+- Lag while busy identifies one-direction grades and compares saved upload and download delays separately.
+- Lag while busy now waits for the first launch reply, drops old confirmations and shares the advertised data allowance across all four streams.
+- Lag while busy now shows live ping counts and median delay for each stage. Stopping an upload no longer traps it in a retry loop.
+- Lag, speed and route tests no longer suggest you are on a call because local Voice is enabled. They warn about recent phone microphone audio instead.
+- Keep awake ignores outdated battery reports. Timers and Plan skip unnecessary wake and battery checks.
+- Dense drive temperature charts show a smoother line and a shaded low-to-high range. Raw readings remain available.
+- Deck Bar restores the previous widget list when a save and the follow-up settings read both fail.
+- Large game images stay in place during live refreshes. Deck Bar keeps edits made before adding a widget.
+- Button feedback stays visible through consecutive refreshes. Keyboard navigation skips dropdown groups as soon as they start closing.
+- Dropdowns reject outdated choices when a device or setting becomes unavailable. Unchanged menus stay open during refreshes.
+- GPU profile changes keep the latest editor open even when earlier readings arrive late. CPU power settings explain which profile Deck switches to.
+- When a rollback installer exits without replacing Deck, Deck restores the previous automatic update pause. About rechecks the saved version after confirmation and prevents conflicting update actions.
+- A second launch now stops waiting if the running Deck stops responding. It won’t automatically repeat a shortcut after an uncertain result.
+- The browser shows automatic display fitting separately from the PC’s current result and warns if it cannot remember your choice.
+- The browser remote reconnects when PC status stops updating and clears queued volume changes when you leave the tab.
+- Older phone layouts with missing button fields open in the browser editor. Late save replies cannot cancel a newer retry.
+- The phone browser discards unfinished mic packets when sound pauses or the connection changes. Stopping capture also releases late screen wake requests.
+- Screen video stops waiting on drained browser audio. Android discards pending playback when the connection or sample rate changes.
+- Phone browser controls now release held gamepad inputs on focus loss. Reconnecting no longer replays an old press or queued pointer movement.
+- The browser screen viewer discards late pictures after a screen change and releases old video players on reconnect.
+- The Android screen viewer drops delayed pictures from before a resize and resets its playback measurements when reconnecting.
+- Battery refresh no longer reuses an earlier page request. Device retries can recover after the PC clock moves backward. Late artwork reads cannot replace a newer selection.
+- Desktop scheduling checks for a changed or expired plan again when saving, including when two requests compete for an empty slot.
+- Phone setup and microphone help no longer tell people to dismiss browser privacy warnings automatically.
+- Scheduled power actions check the current plan before replacing it and flag force-close settings in the confirmation.
+- Activity hides unavailable Undo actions until the list recovers and rechecks each target before undoing it.
+- Search finds more help labels and prioritizes Send for “send file”. Network refresh ignores late replies. Processes shows the current summary above the panes.
+- Windows presets exclude settings still being checked. Ambiguous results stay unverified.
+- Android handles interrupted transfers, changed plans and profiles, stale mixer controls, reconnect gaps and incomplete controller macros.
+- Sensors now keep working when another reading fails, match displayed units and protect unreadable history.
+- This PC distinguishes missing readings from zero. Energy prices and supply settings roll back if saving fails.
+- Clock Contrast applies changes in order. Switching music players no longer lets a failed old write discard a newer volume change.
+- Clipboard quick actions use the full text. A failed Copy next keeps its place, and automatic paste checks the target first.
+- Home keeps the layout being edited steady during game changes and lets you retry a failed discard.
+- Search restores the editor on cancel, ignores repeated Enter and shows the source and age of cached exchange rates. Negative base conversions retain their sign.
+- Settings now explains unavailable previews, support report replacement and alert conditions. Restore locks choices until completion and supports retry.
+- Network tests reject sign-in pages and short downloads. Data per app labels its top-app estimate and ignores old samples after recording changes.
+- Storage rechecks drive mappings before starting a copy or speed test. Verified copy checks source timestamps and shows partial destinations earlier.
+- Lighting follows device changes and keeps matching mouse edits. The cooler preview releases interrupted strokes and clears unreadable frames.
+- Display countdowns include preview latency. Screen Tools ignores old results. Window selection checks the owning process and workspaces keep their own Restore state.
+- Mic test timeouts respect replacement tests. Soundboard edits wait for Save, silent pads explain missing outputs and rapid Chat Mix edits keep their order.
+- Audio checks the current output before Undo and warns when sending sound into voice chat. The mixer preserves the last slider change, missing EQ verification gets a warning and changing tracks cancels a seek.
+- Keep same-model batteries with distinct Windows identities separate. Ignore future readings, hide stale discharge estimates and avoid repeated full-charge notices when readings fluctuate. Search can find runtime help descriptions again.
+- Overlay settings reflect the current renderer during exceptions, keep disconnected sensors on reorder and preserve final slider values. Partial game groups stay editable.
+- Session reports keep game filters across case changes, explain missing averages and flag different frame limits, versions, display modes and power sources. Event timing preserves subsecond order. Target FPS drafts stay with their installation.
+- Game profiles now distinguish installations with matching executable names, retain manual profile changes and check the destination before restoring a backup.
+- PC to PC keeps reviewed folders with their recipient, protects queued texts and app lists from replacement, and distinguishes canceled and expired offers.
+- Controller Test measures new input samples and clears stale results when the controller changes. Keyboard arrows and mouse buttons now work independently. The preview follows active controller artwork, and battery estimates require a current discharging percentage.
+- Deck bar now rechecks controller holds and focus, keeps widget preferences through reordering and offers widget settings when the bar is empty. Hot corners recheck the action before it can run.
+- Death counter now distinguishes waiting from active detection, ignores late readings after focus changes and protects boss actions and corrections from stale selections. Reports distinguish untracked games and History splits overnight play at midnight.
+- Project sync confirms session deletion scope and version destinations. New activity entries mask recognized secrets and the log shows the last reported outcome.
+- Project sync separates incoming replacements, removals and conflicts from new files. Preview refresh clears old results. New sync copies protect files created during transfer.
+- Android remembers your place when you return from Settings. Send keeps unsent text in memory for the current PC. Large labels can wrap into multiple rows, and Small text highlights correctly.
+- Android Quick Settings updates while visible and rechecks actions after unlock. Phone mic and speaker notifications show waiting, paused and active states and offer separate Stop actions.
+- Closing the phone screen during a display change now lets Deck finish restoring the monitors. Failed recovery keeps the saved layout for another attempt.
+- Deck warns when another control layout was saved while you edited. Phone web confirmations expire when the page is hidden, and stale mixer actions ask you to check the device again.
+- The phone speaker and microphone show interrupted and waiting states. Old Mute buttons can no longer switch your mic back on after the state changes.
+- Phone uploads now wait for the PC to confirm the save and show the saved name. Android checks the original PC and shared file when you return from Save and protects saved downloads during recovery.
+- Phone commands now wait for profile results and report slow or skipped requests. A missing switch value no longer turns off Voice, processing or mute. Copy notifications omit transferred text and appear only after Windows accepts the copy.
+- Turning off phone power commands, approval or the phone connection cancels pending power prompts. Each stream listens for changes to its own permission, including a quick off and on.
+- Copy confirmations keep links, codes and transferred text private. Phone pairing hides codes on navigation and reports when a replacement code could not be saved.
+- Drive health plots temperature readings at their recorded times, keeps brief spikes visible and gives SMART details the full width. Disk space labels each scan action and leaves unknown usage blank.
+- Hardware history separates average and peak readings and keeps gaps visible. GPU profiles skip unchanged saves and protect identity fields while applying changes.
+- Hardware tuning choices wrap to fit. Fan comparisons use the full panel. Changing sections resets the scroll position. This PC identifies unknown drive health and shows saved binary space in GiB.
+- Mic and Soundboard flag an unavailable PC input even when another app has CABLE Output open. Switching sidebar styles keeps the setting in view.
+- The Mic page identifies the automatic input, flags unavailable saved microphones and keeps volume, mute and test readings tied to the selected device.
+- Search shortcuts open in the main pane. Escape returns from a shortcut to the search field without reopening the list.
+- Session reports show the selected game’s art. If recent sessions have no FPS data, choose by date and time. Game mode runs group missing readings below the recorded figures.
+- The sidebar shows page names and live details on hover or keyboard focus. Controller and Device batteries share the same date range for saved 30-day readings.
+- Home shows battery levels reported as Empty, Low, Medium or Full. A connected device without a level no longer counts toward battery coverage.
+- Controller → Battery can show saved readings after a disconnect. Failed refreshes label the last known level and suspend live counts and gauges.
+- Lighting keeps the preview paused when you visit Fans. The diagram previews the selected effect even with the physical lights off.
+- Checkboxes and radio buttons use the selected theme’s contrast color. Windows contrast themes get distinct selection indicators. Reduced motion skips shared button, list and tab movement.
+- Sidebar moves keep keyboard focus on the moved item after confirmation. General settings shows shortcuts in one continuous list.
+- Chat mix sits beside app volumes when the full output equalizer is unavailable.
+- Deck asks before a reorder replaces the previous sidebar layout. Clean up switches, game selection, audio sliders and tab movement use the shared Orbit controls.
+- Overview and Sensors now behave like other Hardware tabs. The game picker no longer reserves extra space after full-width rows.
+- Home now shows the game artwork without the eclipse overlay. Portrait covers have a separate crop on Home and in Game profiles.
+- Buttons now use a single press effect. Hover highlights clear when scrolling away or changing pages.
+- Removed competing styles for the sidebar, tab selection, switches, dropdowns and segmented buttons.
+- Game profiles group session performance together and show playtime separately. Desktop action icons respond to hover and keyboard focus.
+
+- Ink, Tide, Cocoa and Linen add four desktop palettes. Deck groups the sidebar into Computer and Tools and keeps old ordering available in Settings. Section markers track the active page and buttons keep their press feedback through redraws.
+
+- Desktop controls now share press feedback. Dropdowns open from the trigger, switches draw a check, and Home size choices stay in place on hover. Tab indicators sweep toward the selected tab.
+
+- Screen sharing keeps fine details when resizing, recovers from temporary decoder overload and shows the width limit beside every preset. Canceling a touch stops a drag without sending a tap. The browser viewer measures playback and retries a stalled stream. Both viewers hide interrupted pictures. Android and WebCodecs now use intermediate HD widths under load.
+- Windows tweaks checks the requested restore point by name and sequence. Undo preserves unrelated empty registry branches, and failed reads no longer replace your history.
+- Afterburner import keeps the preview during a failed settings write and prevents overlapping saves. Health and support reports now recheck watchdog status after a failed query.
+- CPU saves show plan and shortcut problems together. Rejected drafts no longer create a false restore warning. Fan comparisons expire when readings stall and Deck checks the controller again after restart. GPU edits check for a changed selection before submission.
+- Rollback now waits for a confirmed installer exit. A failed launch restores the prior update pause. Unreadable installer records prevent cleanup and selection of an older version.
+- Cleanup rejects incomplete cache discovery and unverified file roots. Disk scans respond to Stop during directory reads. File type percentages include the space used by unlisted types.
+- Screen view now rejects late pictures after lock, retries silent JPEG startup and ends drags when the monitor changes.
+- CPU trials now check for changed profiles. Trials and saves reject a changed core layout even after refreshing the editor.
+- Repeated Afterburner import requests keep the current preview and its choices, including after a failed save.
+- Game server tests keep other games’ pins when removing a game and stop only the selected test.
+- Lag spikes now keeps each game’s measurements separate and stops reusing pending readings after a recording change. The day chart opens saved spikes even when recording is off.
+- Network separates local status and public reachability. Delayed lookups and ping replies from a previous local address are discarded.
+
+- Start with Windows restores the switch if Windows rejects the change and warns if a deferred choice fails on startup. Releasing the Deck bar controller size or opacity slider now waits for earlier previews to finish.
+
+- Opening Deck twice during startup now queues shortcuts for the first window. A second launch avoids loading settings and starting background services again.
+
+- Deck explains when it cannot verify a release. Install buttons check the version you saw, including in notifications after a switch between beta and stable releases.
+
+- Stopping an update delays automatic retry. About shows failed backup warnings. Going back skips automatic installation of the version you left and keeps manual installation available.
+
+- Uninstall explains which data stays and warns if Deck detects incomplete cleanup. A failed CPU recovery check skips removal of roaming data.
+
+- Fan speeds distinguish zero RPM, unavailable readings and control signals. Fan selection follows the named channel when the controller changes its order. Conflicting edits stay pending for recovery.
+
+- Hardware changes stay available after a failed save. Retrying preserves newer changes to unrelated settings and warns about conflicting edits.
+
+- Fan presets in the tray and Deck bar now check that the selected sensors are available and report save failures. Fixed-speed comparisons refresh and distinguish a matching signal from measured RPM.
+- Fan trials now use the controller’s countdown. A failed Keep preserves pending edits, and other saves cannot silently keep temporary curves.
+- Fixed game and time rules reporting failed hardware saves as successful. Undo now checks whether the setting has changed since the rule ran.
+- Cancelling a curve drag now restores the original points in Fans and GPU profiles. Fans shows a separate sensor preview, clears stale readings and refreshes the example and trial controls on the first edit.
+- Renaming or copying a fan curve now checks for affected game and time rules. Long curve names stay intact in schedules. A missing game preset stays visible until you replace or remove it.
+- Deleting a curve shows affected fans and offers a replacement. Restoring defaults previews changes and can keep copies of customized curves. Outdated confirmations leave your draft alone.
+- Fan mixes now open with the assigned curves and rule. Changing one fan’s preview leaves the others alone. Missing sensors and ambiguous curve names get an explanation.
+- Following rules load each fan’s saved speed difference, preview a 20–100% target and catch loops before you apply changes.
+- Two speeds keeps incomplete entries through refreshes, checks them before trials and saves, and shows shared custom rules under All fans.
+- Fan previews now include two-speed rules, selectable quiet hours and time labels. Editing points or changing the simulated conditions clears outdated graphs.
+- Ramp controls distinguish immediate increases from default decreases. Clearing an input keeps the previous limit, and valid edits survive a redraw.
+- The slow-down graph now follows controller temperature smoothing and updates while dragging. Both presets remain available from custom values.
+- Quiet hours now explain equal endpoints and refresh the schedule marker when readings are unavailable.
+- Fan stop now shows eligible channels and both stop and restart temperatures as you drag.
+- Hardware recovery prevents duplicate restart requests and keeps delayed status replies from replacing newer results.
+- Fan calibration rejects stale speeds and preserves previous results on incomplete runs.
+- Batch measurement checks each fan before starting it. Fan detection now tracks the current header and stops after dismissal even if Start answers late.
+- GPU profiles separate saved edits from failed applies, discard interrupted curve drags and show draw and limits separately. GPU test loads reject ambiguous adapters.
+- CPU profile editing keeps drafts when a profile disappears and checks the active plan before saving. CPU and GPU profiles flag conflicting shortcut names. The CPU panel shows burst and sustained limits separately.
+- CPU clock readings follow the correct core type. Trials show pending recovery at expiry. Disabled profile shortcuts remain visible and active media keys are reserved.
+- Windows tweaks now explains unavailable matches, keeps failed drafts for retry and stops when a restore point is unconfirmed.
+- Cleanup refuses stale selections and keeps recoverable installer moves separate from permanently emptying the Recycle Bin.
+- Cleanup distinguishes unreadable folders from empty ones, rechecks selections on confirmation and reports sizes removed separately from items sent to the bin.
+- Disk space keeps partial scans out of folder comparisons and ignores delayed replies from a previous folder.
+- Locked files rechecks the app after confirmation. Installed apps preserves separate registrations and update checks report unexpected output.
+- Prevented an unsupported built-in app request from targeting OneDrive and stopped stale cleanup selections from applying to a later scan.
+- Protected the Store queue after failed reads and kept previous results when the installed app scan fails. Retrying an undervolt save keeps matching profiles and their shortcuts.
+- Fixed delayed startup refreshes reversing the displayed switch. Startup Watch keeps Undo through unavailable registry and folder reads. A locked timer file no longer starts an empty list. Retyping a duration while saving preserves the new draft. A running stopwatch can reset immediately.
+- Protected app recovery details before uninstalling, kept open tasks from falling out of history and stopped stale startup confirmations. Corrected monthly battery readings after out-of-order reports and hid future readings after a clock change.
+- Fixed false sleep labels for wireless devices, lost Cloud III levels during charging checks and stale Bluetooth readings after wake. Corrected sleep session ordering and missing battery units.
+- Updated the sidebar and tabs. Find Session reports under Gaming, Network under Connections and Locked files under Storage. Compact reports open on the selected session.
+- Apps to close now opens with the shared list. Select an app name for details or use its switch to change the list.
+- Performance overlay has compact presets, detailed previews on demand and a shared Show overlay switch. Paused frames and failed refreshes no longer appear live.
+- Death counter now shows attempt durations as selectable bars. Switch to Trend for the full recorded series, filter sessions by date or counting method, and turn counting on or off per game. Refreshing the same fight keeps the selected chart view.
+- Deck bar has a readable widget layout preview and a detailed controls view. Customize widgets before adding them, move them with the keyboard or mouse, and undo a widget reset without reverting other bar settings.
+- Session reports opens the latest saved report. Switch to Live or Game mode runs, compare recent sessions and inspect frame readings in a chart or table. Missing replies can be retried.
+- Mixer puts the output picker beside volume and keeps additional players under Other players. Devices lists outputs beside per-app routing, with Grid view available.
+- Mic shows each available filter with its controls directly below. Soundboard adds a favorite button to each pad and groups Stop all and both listening levels with playback.
+- Device batteries pairs a selectable list with the selected device’s chart, warnings, picture and supported headset controls. Delayed history replies no longer replace newer selections.
+- Controller now shows the overlay art at full size, includes precise offsets with Undo, and lets you switch battery history between controllers.
+- Lighting puts color, brightness and speed beside the effect choices. Cooler display pairs sensor switches with readings and starts the preview when it comes into view.
+- Hardware has a separate Overview tab. Sensors keeps the selected device when opening its graph. Choose the statistics columns and see how far each reading is from its average. Charts leave gaps across interruptions.
+- Alerts shows each rule’s conditions and actions in a compact list. Edit one rule at a time, retry failed loads and find notification channels and sensor logging in consistent locations.
+- CPU and GPU now show recent load and live readings beside saved targets. Select a saved profile to compare it, then choose Use to apply it.
+- Fans shows speed and output together, adds sliders for each curve point and puts simulated response alongside fan calibration. Signal-only channels no longer appear as stopped fans on Curves.
+- This PC puts component specs beside weekly health and links to supported hardware pages. Copy specs can omit monitor names, graphics driver version or free space by drive.
+- Crashes links events to nearby session reports, compares recorded profiles with current selections and offers a health summary without log messages. Late timeline replies no longer overwrite newer readings.
+- Drive health separates free space from SSD wear and brings warnings, speed tests and verified copies together for the selected disk.
+- Disk space opens with a breakdown of the largest folders. Switch to File types or Treemap without rescanning. A rejected scan request keeps your previous results available.
+- Clean up separates inspecting a category from including it. Clear resets the selection. Locked files shows recent paths with their folders and ignores late picker replies.
+- Installed apps now puts search and sorting above the list and adds a Runtimes filter. Updates shows installed and available versions side by side and lets you update one app independently of the checked list.
+- Built-in apps supports reviewing several removals together. Microsoft Store separates saved downloads from updates and lets you filter paid results or open free apps in Store.
+- Processes can show each process ID or group apps. Select a resource to sort by it. Startup apps adds source and disabled filters, and Startup optimizer compares Windows times separately from firmware.
+- Power use now shows live component estimates, daily or monthly history, and a separate rate comparison for gaming. Choose USD, EUR, GBP, CAD or AUD for display.
+- Keep awake puts Windows requests beside your controls. Timers preview the duration as you type. Power plans group triggers by Time, Jobs, Activity and Hardware and reject invalid durations before review.
+- Windows tweaks opens on searchable settings with a preview, pinned settings and separate Presets and History tabs. Taskbar links lead to the selected setting. Clock Contrast shows four sample backgrounds beside the controls.
+- Music pop-ups put triggers first and appearance beside the preview. One card now shows volume inside the song. App permissions have their help link back in Windows tweaks.
+- Preview a system event without enabling it, hide closed music players without losing their choices and adjust position and size together. Cancel a resize to restore the starting dimensions.
+- Select a screen in Display to see its modes, inputs, picture settings and test patterns. Refresh discovers monitor changes. Deck requests rollback if the chosen screen disappears during a mode change.
+- Preview all eight window arrangements before applying one. Workspace edits retain an unavailable profile and previously saved brightness. Snap controls fit alongside the layout preview.
+- Launch screen tools directly and preview a clipboard item before pasting. A delayed or invalid pattern search no longer displays unrelated items.
+- Compare lag spikes with the selected event and its possible causes side by side. Reopening Network can now recover immediately from a stalled connection lookup.
+- Find apps by name without changing totals, filter measured game regions and compare saved lag tests beside the current result. Both network history resets now explain what will be removed before clearing.
+- PC to PC keeps drafts by recipient, shows what will be shared before creating a link and keeps finished transfers visible.
+- Processes opens with the latest available list while new readings arrive. Phone pairing separates home and away codes, and sending text keeps any newer draft.
+- Preview saved phone buttons and controller positions before editing. Screen access, stream quality and phone audio routing now have dedicated views.
+- Project sync shows the sync choices on Status. Sync now stays available beside Pause and Preview changes.
+- Select a project or session to see its details. Folder warnings open the affected project. The activity log is searchable and shows the newest events first.
+- Find pages by sidebar section in Settings → Features. Check hidden pages, restore visibility or adjust linked tray groups. General also keeps consecutive hot corner changes and lets you retry loading shortcuts.
+- Choose Orbit or Midnight separately in Appearance. Iris, Lagoon, Apricot and Rose join the accent colors.
+- Settings → Search shows file scan progress, incomplete folders and a retry if status is unavailable. Saved actions can recover separately.
+- CPU and GPU settings group profile switching, available hardware controls and memory cleanup. Missing saved profiles are labeled and kept until you choose a replacement.
+- Notifications accepts precise NVMe thresholds and links to per-drive temperature warnings. Failed startup or network alert reads can be retried individually.
+- Data & recovery lists pre-update copies alongside weekly backup settings. File export now checks for password protection when clipboard history is selected.
+- Connections settings list trusted-device pages and flag keyboard shortcut conflicts. Search Review actions by command, profile or page.
+- About shows Deck’s version alongside support and diagnostics. Review support text before copying and expand release notes when needed.
+- Reset units in Appearance restores clock, network, temperature and memory units while keeping other preferences.
+- Android pairing explains camera use before asking. Manual entry stays above saved PCs and malformed links are rejected before connection.
+- Android Settings separates Disconnect from Forget. Pairing again keeps the name, remote address and wake details for the same trusted PC. Active file transfers block switching and pairing.
+- Android now shows when the phone received PC readings. Missing usage and network readings no longer appear as zero.
+- Android Stats adds a one-minute CPU, GPU and memory chart with gaps for missing readings. Large numbers remains available. Clock values follow the PC setting.
+- Android Alerts tracks read and dismissed notices per PC. Replies to old questions no longer queue for a future connection.
+- Android Profiles puts CPU and GPU shortcuts with their own controls. The dashboard and Quick Panel share pending switches and display the profile reported by the PC.
+- Android Mixer separates device controls from app levels. Channels controls visibility on the phone and Quick Panel. A changed output or disappearing app ends its old slider gesture.
+- Android timers show deadlines in the phone’s time zone. Pause, resume, restart, extend and remove wait for the PC’s timer list. Presets now have a separate Start button.
+- Android power controls name the PC and explain what each action does. Reconnecting invalidates open confirmations. Cancel and Snooze check the latest schedule before sending.
+- Android Live screen adds zoom and toolbar placement to Stream controls. Fit shows the whole desktop. Direct taps in the black bars no longer trigger multi-finger clicks.
+- Android gamepad edits have separate Save and Cancel actions. Holding the same control with two fingers keeps it pressed until the last finger lifts.
+- Android keyboard layouts keep Undo separate, confirm deletion, and cancel held keys and repeating scroll on interruption. Incomplete shortcuts leave the previous binding intact.
+- Android Send keeps the queue separate from history. Files show their destination. Paused items can be canceled and rejected items can be dismissed.
+- Moved Apps to close beside the game picker and grouped backup settings under Saves. During play, the active game’s profile shows current readings, session changes and the stop control together.
+- Updated switches, sliders, checkboxes, radio buttons, menus and segmented controls. Added Light in Settings → Appearance.
+- Edit Home shows each tile’s size before you hover. Fixed low-contrast game details in Light and updated the volume controls on Home and Mixer.
+- Edit Home shows each tile’s size before you hover. Fixed low-contrast game details in Light and updated the volume controls on Home and Mixer.
+- Session reports link the largest recorded FPS drop to its readings. Fixed grouped stutters, late observer samples, reminder retries and misleading process and network attribution.
+- Session reports separate 3D activity from video engines, show disk bursts against earlier readings and flag possible window switches without assuming intent.
+- Startup checks for conflicting changes before Undo, keeps disabled items accessible and avoids counting total runtime as extra delay.
+- Fixed pausing a timer at zero, invalid stopwatch seconds at rollover and stand-up reminders that waited a full interval after snooze.
+- Scheduled power actions recheck activity during the warning and stop if Deck cannot clear the saved action. Desktop controls check which plan you saw.
+- Saved actions keep unavailable choices during edits. Wake checks keep their own results. Battery reports skip wear comparisons for unidentified packs and show time offsets when Windows supplies them.
+- Time rules keep unsaved edits, catch up across midnight and skip successful fields on retry. Interrupted tasks hold power plans by default. Process selection survives file path updates and keyboard focus follows the same child process after sorting.
+- Processes marks partial totals and checks process identities before ending tasks from the list or Search. File checks reject changed files and release failed jobs.
+- A missed undervolt progress update keeps Stop available. Afterburner import checks the graphics card and preview, keeps existing shortcuts and counts newly added profiles.
+
+- Setup respects a disabled Start with Windows choice from the moment it registers the task. If saved settings cannot be confirmed, Deck leaves the existing sign-in task alone. Check Deck health for scheduled task warnings.
+
+- Local setup verifies the selected build before replacing Deck.exe and reports when a background start request fails. Removed five empty stylesheets from startup.
+
+- Deck health now checks whether the crash recovery monitor has stopped. It warns when hardware recovery may be unavailable. A driver restart waits for evidence that the previous Deck process exited.
+
+- Deck rechecks the restart setting and crash limit after waiting for installers. An earlier crash should no longer reopen Deck after you quit a newer session. Recovery messages distinguish a Windows restart request from confirmed hardware results.
+
+- Deck health can open while Windows crash history is still loading. It names unavailable tasks and offers Check again. PC transfers and project sync start independently. If saving settings cannot start, Deck warns you before edits can be lost.
+
+- If Deck cannot read your settings at startup, it protects the original from later saves and explains how to recover. Damaged files keep separate recovery copies. Deck leaves newer backups alone.
+
+- Upgrades keep your Audio tab order, an empty list of search folders and explicit choices for game profiles and network reports. Home removes duplicate tiles without moving the first copy.
+
+- Rapid settings edits keep their order. Changing overlay opacity keeps a scale set in another window. Quit from Settings lets you stay open if saving fails.
+
+- Settings shows when a preference reaches disk, when Deck is retrying and when a save is unconfirmed. If Deck rejects a sidebar move, the previous order returns.
+
+- Keep awake shows the same end time on Home and Power. Adding 30 minutes keeps the original seconds. An expired timer stays off if an old click arrives late. Search shows the whole minutes it will request. Moving the system clock keeps the remaining duration intact. Presets, custom minutes and the screen switch now share one card. Home and Deck bar follow replacement timers.
+- Keep awake waits for valid download settings before watching. A new download restarts the quiet period, and a delayed check can no longer overwrite a different session.
+- Keep awake keeps your chosen app visible if it disappears from the list. Refresh apps checks again without losing edits to other fields. Stopping a watch stays responsive during process scans.
+- If Windows declines a screen change, manual Keep awake retains the previous setting and stays active. Refresh list in Windows requests checks again immediately. Search and Activity reject actions aimed at a different kind of session.
+
+- Deck Remote for Android puts playback and shortcuts first, shows the target PC in power controls and lets you switch profiles from Profiles. The browser remote moves navigation to the bottom in portrait and the side in short landscape windows.
+
+- Home follows the device battery warning settings. Search opens Locked files directly, and a custom Network order keeps Diagnostics accessible. Improved small-window layouts for fan tests, Windows tweaks and power use.
+
+- Compare CPU and GPU readings in Sensors → Overview. Switch between focused graphs and My layout. Drive health keeps copy progress visible on both tabs.
+- Switch Soundboard between pads and a list. Play with keys uses 1–9 while the board has focus. Windows tweaks now includes interactive examples. Find Locked files under Clean up.
+
+- Gaming puts the game picker, last session and profile settings together. Compare recent sessions, inspect time per attempt in Death counter and preview the overlay or Deck bar beside its controls.
+
+- Orbit is now the default look for the main window and Home. Switch between Everyday, Gaming and Hardware from Home. Each layout remembers its own tile arrangement and spacing. Existing custom layouts stay in place.
+- Add Batteries, Cooling, Lighting, Power use or Timers from Edit Home. Available readings depend on the devices and services connected to Deck.
 
 ## 5.5.0 — 2026-12-16
 - Removed: the user guide and its links in search and Settings > About.
