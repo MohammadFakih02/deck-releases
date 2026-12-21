@@ -2,6 +2,24 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 6.1.0 — release candidate
+
+- Pick a mic sound with one click. Fine-tune the filters or restore your previous mix. EQ, gain, monitoring and voice effects stay in place.
+- Add Voice chat or Performance widgets together in Deck bar. Open microphone permissions, App Installer or Tailscale directly from setup.
+
+- Windows presets show each change inline. Uncheck exceptions and apply directly. Activity groups current changes separately from events and logged actions.
+- Added setup recovery for Windhawk, Equalizer APO and VB-CABLE. Load AutoEq files directly, check pasted hardware profiles automatically and open a matching game from a folder scan.
+- Look up locking apps from Disk space, share full clipboard text and copy separate task start and finish commands. Missing programs on a synced PC are rechecked when you return from setup.
+
+- Mixer groups automatic switching and saved outputs under Rules & profiles, leaving Devices focused on outputs, microphones and app routing.
+- Taskbar can install missing Clock Contrast and taskbar mods through supported Windhawk 2 installations. Existing mods and disabled choices are preserved.
+
+- Preview the actual Home scale while editing. Choose Fit or 75%, 85%, 90%, 95% or 100% per layout.
+- Game profiles open the playing or most recently played game. Sensor selection survives live updates. Windows tweaks keep status actions beside the toolbar.
+- Check a running shutdown plan without opening a replacement form. Explore the smaller items in Disk space and confirm each eligible item before recycling.
+- Soundboard handles more MP3 tags. Mic shows the Windows mute state separately from the action. Output EQ offers an optional backed-up Equalizer APO connection with undo.
+- Device photos fit the same frame. Connected devices retry missed battery reports. Supported Logitech mice use the effect slots reported by each lighting zone.
+
 ## 6.0.0 — 2026-12-20
 
 - Cancelling a startup analysis or game server ping now discards results that arrive just as you cancel.

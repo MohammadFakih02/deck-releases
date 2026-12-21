@@ -55,6 +55,12 @@ In **Audio → Mixer**, choose your headphones or speakers and adjust each app s
 
 [![Mixer with a headphone volume slider, per-app levels and output equalizer](docs/screenshots/audio.png)](docs/screenshots/audio.png)
 
+**Mic presets in 6.1** · Open **Audio → Mic → Filters** and choose **Natural**, **Quiet room**, **Fan noise** or **Gaming**. Use **Fine-tune filters** for individual controls. Presets leave EQ, volume, effects and the listening device alone. Use **Undo** immediately or **Restore custom filters** before closing Deck.
+
+**Mixer in 6.1** Mixer → **Rules & profiles** holds saved outputs and automatic switching. Devices keeps microphones beside app routes.
+
+**Setting up output EQ?** With Equalizer APO installed on your output, turn on **Output equalizer**, choose a preset and select **Connect Equalizer APO**. Deck backs up `config.txt` beside the original before adding a link. **Undo connection** removes Deck’s link. Manual setup remains available if the file needs attention. Available in 6.1.
+
 **Want to hear your microphone?** Open **Audio → Mic**, select the mic you speak into, choose your headphones under **Listen on**, then turn on **Hear myself**. The five-second test checks your level without playing it back.
 
 **Want friends to hear your soundboard?** Add sounds in **Audio → Soundboard**. For voice chat, set up [VB-CABLE](https://vb-audio.com/Cable/) and choose **CABLE Output** as the microphone in your chat app. Keep your physical mic selected in Deck.
@@ -94,6 +100,18 @@ You can also open the pads from **PC → Soundboard → Open pads**. Other remot
 | **Connections** | Investigate network lag, transfer files between PCs and pair a phone. |
 
 [![Sensors with a CPU temperature graph and readings from other devices](docs/screenshots/sensors.png)](docs/screenshots/sensors.png)
+
+### Windows presets and Activity in 6.1
+
+Open **Windows → Windows tweaks → Presets**. Choose a goal on the left to see what would change. Uncheck anything you want to keep, then choose **Apply**. Deck checks the current values again. Some changes need a restore point, a separate warning or a restart.
+
+Select the pulse icon to open **Activity**. **Current** shows what you can stop or undo. **History** has a **Failures only** filter and a separate log for changes made from the tray or phone.
+
+### Taskbar setup in 6.1
+
+Install Windhawk 2 with its command-line tool in the default Program Files folder. Open **Taskbar** in Deck. Use **Install** beside the Clock Contrast painter, Taskbar Clock Customization or Windows 11 Taskbar Styler. Each mod is optional. Existing installations keep their settings. You can turn mods off here or remove them in Windhawk.
+
+On older Windhawk versions, use the manual steps in **Clock Contrast** or update Windhawk. If Windows Explorer hasn't loaded the painter, the clock color won't change yet.
 
 ## Compatibility and troubleshooting
 
