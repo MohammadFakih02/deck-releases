@@ -87,6 +87,10 @@ You can also open the pads from **PC → Soundboard → Open pads**. Other remot
 
 ## Explore Deck
 
+Select a profile in **Hardware → CPU** or **Hardware → GPU** to switch immediately. To compare it with current readings first, choose **More → Compare with current**. The checkmark stays on the selected profile during comparison.
+
+In **Desktop tools → Display**, set **Digital vibrance** to 50% for neutral colors. Supported NVIDIA displays can go down to 0% for less color or up to 100% for more.
+
 | Open | What you can do |
 | --- | --- |
 | **Gaming** | Customize the performance overlay, count deaths by boss and put session controls on the Deck bar. |
@@ -133,7 +137,9 @@ Start with stock settings. Changing voltage, clocks or fan speeds can cause free
 <details>
 <summary><strong>Why is the overlay missing in a game?</strong></summary>
 
-Open **Gaming → Performance overlay** and check which renderer is selected for that game. Deck can draw a separate window or use [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/). A game may report FPS even when its display mode or anti-cheat policy prevents the overlay from appearing.
+Open **Gaming → Performance overlay → Behavior** and choose **Auto**. It uses [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) when available. If Deck detects a DirectX mismatch, it tests a fix for that game. Confirm only if you can see the overlay. Deck restores the original profile when you close the game.
+
+Still seeing FPS in Deck but nothing in the game? Use **Can’t see the overlay?** to let Deck draw a separate window for that game. The RivaTuner graph and limiter are unavailable in that mode. Some exclusive fullscreen games hide separate windows.
 
 Deck doesn't inject code into games. It pauses PawnIO access for FACEIT and hands fan control back to the BIOS. Check the game's own policy before using third-party overlays.
 

@@ -2,7 +2,18 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
-## 6.1.0 — release candidate
+## 6.1.1 — 2026-12-22
+
+- Home’s Fit to screen closes gaps before scaling down. Switching back to a fixed scale restores the saved positions.
+
+- Digital vibrance now goes down to 0% on supported NVIDIA displays. 50% is neutral. Older drivers keep the boost range. Deck remembers the original desktop value when applying saved game settings.
+- Display controls stay in place as monitor details arrive. The Home tile size selector stays readable at smaller scales.
+
+- Larger hardware drawings make parts easier to identify in CPU, GPU, Sensors, Fans, Drive health and This PC. Click a CPU or GPU profile row to switch. A checkmark shows the selected profile. Preview without switching from **More → Compare with current**.
+
+- Performance overlay now defaults to **Auto** for new setups. It can test a DirectX correction for one game, remember your confirmation and restore the original RivaTuner profile after play. Deck can draw the overlay when RivaTuner is unavailable or has no frames for the foreground game. Existing renderer preferences and game exceptions stay in place.
+
+## 6.1.0 — 2026-12-21
 
 - Pick a mic sound with one click. Fine-tune the filters or restore your previous mix. EQ, gain, monitoring and voice effects stay in place.
 - Add Voice chat or Performance widgets together in Deck bar. Open microphone permissions, App Installer or Tailscale directly from setup.
