@@ -172,7 +172,7 @@ You can use the dashboard without changing any hardware settings. Available cont
 
 | Component | Support |
 | --- | --- |
-| CPU | Windows power plans. Supported Intel CPUs also offer power limits and clock controls. Turbo ratio adjustments require an unlocked model. |
+| CPU | Windows power plans. Supported Intel CPUs also offer power limits and clock controls. Turbo overclocking is off until its driver module allows it. |
 | GPU | NVIDIA tuning on supported cards. AMD and Intel graphics offer sensor readings where available. |
 | Fans | Supported Nuvoton NCT668x, NCT679x and ITE controllers, plus select HP laptops. Unverified chips are monitor-only. |
 
@@ -197,7 +197,7 @@ Deck doesn't inject code into games. It pauses PawnIO access for FACEIT and hand
 The Windows setup doesn't have an Authenticode signature, so SmartScreen may show a warning. Download from the [official releases](https://github.com/MohammadFakih02/deck-releases/releases). To check a download, run this in PowerShell from the folder containing the installer, substituting the filename you downloaded.
 
 ```powershell
-Get-FileHash .\Deck_6.2.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Deck_6.2.1_x64-setup.exe -Algorithm SHA256
 ```
 
 Compare the hash with the matching `.sha256` file on the release page. If they differ, don't run the installer.

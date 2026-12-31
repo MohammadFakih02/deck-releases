@@ -2,6 +2,27 @@
 
 All notable changes to Deck. Setups for each version are on the [Releases](https://github.com/MohammadFakih02/deck-releases/releases) page.
 
+## 6.2.1 — 2026-12-31
+
+- Fixed CPU profiles that could not be switched after trying a CPU overclock. The part Deck uses to reach the CPU never allowed that overclock, so it is no longer offered, and profiles that have one now work without it. A power cut can no longer leave CPU and GPU profiles blocked. The GPU startup profile now waits for a slow start instead of being skipped.
+- Editing Home with Fit to screen no longer moves tiles a second time after you drop one, and tiles slide smoothly at every scale. Changing the tile spacing is faster.
+- Messages inside Deck no longer pile up. A new change closes the oldest message, and repeating the same kind of change keeps only the newest Undo.
+- Quiet pop-ups are quieter. Received files, overlay notes, counted deaths and automatic changes go to Activity. Questions, reminders, warnings, low batteries and your own failed actions still appear.
+- Switching a profile inside Deck no longer adds a desktop pop-up. Games that block hardware control say so once, and Windows tweaks that changed back are reported once instead of at every start.
+- First network use by an app follows your pop-up setting and no longer replaces a fan or temperature alert.
+- A burst of pop-ups no longer pushes out one that waits for your answer.
+- You can delete a clip from the gallery. It goes to the Recycle Bin, and it works while replay or a recording is on.
+- Clips deleted in File Explorer leave the gallery. Before, they could stay listed while replay was on or after you opened the full library.
+- Fixed instant replay and recording stopping when Windows was slow to recognize the screen after it woke up. Replay keeps what it already holds, and a recording stays in one file.
+
+- Every shortcut now has a clear button.
+
+- Fixed the Install button in Settings → Updates, which showed an error instead of starting the update.
+
+- Fixed "permission denied" when installing or updating the video export pack on PCs upgraded from an older Deck.
+
+- Video export pack 3 works with every Deck 6 version from 6.2.0, so a Deck update no longer needs a new pack. A new installation keeps itself up to date, and you can turn that off in Settings → Updates.
+
 ## 6.2.0 — 2026-12-31
 
 - Optional video export pack 2 adds CPU AV1 in MP4, H.264 in MKV and VP9 in WebM. Check for it in Settings → Updates. Existing pack users should select Update pack.
