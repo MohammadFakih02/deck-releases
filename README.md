@@ -26,7 +26,7 @@ You can change your choices later in **Settings → Features**. Hiding a page le
 
 Looking for a setting? Press **Ctrl+K** and type a few words, like `fan curve` or `microphone`. Clear the search to return to your previous page.
 
-[Game profiles](#set-up-a-game) · [Stutters](#why-did-my-game-stutter) · [Audio](#set-up-sound-and-voice-chat) · [Phone](#use-your-phone-as-a-remote) · [More tools](#explore-deck) · [Troubleshooting](#compatibility-and-troubleshooting)
+[Game profiles](#set-up-a-game) · [Stutters](#why-did-my-game-stutter) · [Media](#record-replay-and-edit) · [Audio](#set-up-sound-and-voice-chat) · [Phone](#use-your-phone-as-a-remote) · [More tools](#explore-deck) · [Troubleshooting](#compatibility-and-troubleshooting)
 
 ## Set up a game
 
@@ -48,6 +48,50 @@ Start with **Gaming → Session reports**. Pick the session by date and time, th
 | The report says **No FPS** or **No verdict** | Deck didn't collect enough data to assess part or all of the session. A missing reading doesn't mean the game ran smoothly. |
 
 Deck can use its own frame readings when RivaTuner has none. If a background task coincides with a hitch, try another run with that task paused before blaming it for the slowdown.
+
+## Record, replay and edit
+
+The **Media** workspace is available in Deck 6.2 and later.
+
+### Record a display
+
+1. Open **Media → Capture settings**. Choose one display and a sound source. Anything visible on that display can appear in the video, including notifications and other apps when you switch windows.
+2. In **Capture**, check the display and devices, then choose **Record screen** or **Record screen with mic**. **Alt+F9** starts and stops a recording. The shortcut uses the display you're working on.
+3. Choose **Stop recording** to finish the MP4. In **Latest recordings**, use **Play** to open your usual player or the folder button to find the file.
+
+Deck starts in `Videos\Deck`. A recording goes in the folder for the game visible when you start. A replay uses the game visible when you save. If Deck can't identify a game on that screen, look in **Desktop**. Changing the recording folder leaves existing files in place.
+
+| What you want to hear | Choose under Sound |
+| --- | --- |
+| Apps playing through one output | **PC**. Check that your game uses that output. |
+| Game and voice together in a player | **PC + mic → Mix together**. Deck balances your voice against PC sound. |
+| Independent controls for editing | **PC + mic → Separate**. Most players play one track at a time. Select **Microphone** in the player to hear the second track. |
+| Only your voice or no sound | **Mic only** or **Silent** |
+
+The microphone starts off. **Alt+M** toggles the recording microphone when available. You can change the shortcuts in **Capture settings**. If a device disconnects, check the input levels when it returns. Missing sound during the gap cannot be recovered.
+
+### Keep the last few minutes
+
+In **Capture**, choose **Keep the last** (5 seconds to 5 minutes) and **Start replay**. Deck estimates the memory needed. Let the buffer fill, then choose **Save replay**. Set **Save shortcut** and **Instant replay on or off** in **Capture settings** if you want keyboard controls. Both start unassigned.
+
+**Start replay with Deck** begins buffering now and on future Deck launches. Starting a recording clears the unsaved buffer, so save anything you want first. When you stop, Deck starts a fresh buffer if replay was running and can safely resume. If it stays off, check the reason shown in Capture. You can still change icons and banners during capture.
+
+### Pick a video format
+
+Start with **60 fps** and **H.264** for compatibility. A 120 or 240 fps file can contain repeated pictures when the game runs slower. Check the actual output dimensions beside the bitrate.
+
+Under **Capture settings → Advanced**, **Encoder** chooses the hardware or CPU. **Video format** chooses the codec. Encoder **Auto** tries hardware first. Format **Auto** compares GPU samples for your settings. **H.265** and **AV1** also require a successful GPU check. CPU recording uses H.264. Check the active format before relying on a particular codec.
+
+### Make a clip
+
+1. Open **Media → Editing**. Choose a recording, open **Saved drafts**, or select **Import videos**. You can drop local videos onto the page. Use compatible SDR MP4, M4V or MOV files with H.264 or supported HEVC video and up to two AAC tracks. Windows must be able to decode them. For a video you plan to edit in Deck, H.264 is the safest recording choice.
+2. Use **Add** for the main sequence (V1) or **V2** for a video over it. Drag a clip edge to trim. Move the playhead and choose **Split**, or use **Mark section** to keep or remove a range. Right-click a clip for more actions.
+3. Select a clip. Use **Picture → Crop in preview** and drag the handles. Under **Sound**, adjust the linked audio tracks and use **Preview mix**. A voice already mixed into a single track cannot be separated again.
+4. Choose **Export clip**. Start with **Share** for an MP4 up to 1080p60, **Fit file size** for a limit or **Custom** for a bitrate target. Choose **One mixed track** to hear both sources in a player. Use **Show in folder** after the export finishes.
+
+Scroll the timeline with the mouse wheel or select **Fit** to see the whole project. For Deck recordings, choose **Fast export** to copy the original video without re-encoding. Each segment must start on a keyframe with matching video settings and no visual changes. If a cut needs rendering, choose **Original size** to keep its exact timing. The summary shows whether audio can be copied or needs mixing.
+
+MP4 export works without an extra download. H.264 supports CPU encoding. Compatible NVIDIA systems can also offer HEVC and AV1. MKV and WebM require a separate verified pack. Edits leave the original videos untouched. Keep the source files available when you reopen a draft.
 
 ## Set up sound and voice chat
 
@@ -80,6 +124,8 @@ The [Android companion](https://github.com/MohammadFakih02/deck-releases/release
 3. Scan the code with your phone. Without camera access, choose **Copy link** on the PC and **Enter the link by hand** in the Android app.
 
 Keep the link private. To revoke access for all paired phones, generate a new code and pair only the devices you want to keep.
+
+To update from Android 1.0, download **Deck.apk** and install it over the current app. From 1.1, open **PC → Settings → Phone app → Check for updates**. This contacts GitHub and may download the APK. Deck checks its checksum, package, signing certificate and Android build number. Tap **Install update** and confirm in Android. If Android asks you to allow installs from Deck, return to Deck and tap **Install update** again. Keep the existing app installed to preserve pairing.
 
 **Turn your phone into a soundboard.** Open **Sound → Soundboard** in the Android app. Turn on Voice if prompted, filter by favorites and choose a pad size. The screen stays awake while you're connected with Voice on. Tap a pad to play it on your PC or **Stop all** to cut playback.
 
@@ -137,9 +183,9 @@ Start with stock settings. Changing voltage, clocks or fan speeds can cause free
 <details>
 <summary><strong>Why is the overlay missing in a game?</strong></summary>
 
-Open **Gaming → Performance overlay → Behavior** and choose **Auto**. It uses [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) when available. If Deck detects a DirectX mismatch, it tests a fix for that game. Confirm only if you can see the overlay. Deck restores the original profile when you close the game.
+Open **Gaming → Performance overlay → Behavior** and check the renderer. In 6.1, use **Can’t see the overlay?** to try Deck's own window. Confirm a RivaTuner correction only if you actually see the overlay.
 
-Still seeing FPS in Deck but nothing in the game? Use **Can’t see the overlay?** to let Deck draw a separate window for that game. The RivaTuner graph and limiter are unavailable in that mode. Some exclusive fullscreen games hide separate windows.
+From 6.2, **Deck** is the default renderer. It uses Windows frame events for FPS and the frame-time graph. Check the game's exclusions and try borderless mode if exclusive fullscreen hides the window. **RivaTuner** is an optional renderer for people who use [RTSS](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/).
 
 Deck doesn't inject code into games. It pauses PawnIO access for FACEIT and hands fan control back to the BIOS. Check the game's own policy before using third-party overlays.
 
@@ -151,12 +197,12 @@ Deck doesn't inject code into games. It pauses PawnIO access for FACEIT and hand
 The Windows setup doesn't have an Authenticode signature, so SmartScreen may show a warning. Download from the [official releases](https://github.com/MohammadFakih02/deck-releases/releases). To check a download, run this in PowerShell from the folder containing the installer, substituting the filename you downloaded.
 
 ```powershell
-Get-FileHash .\Deck_6.0.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Deck_6.2.0_x64-setup.exe -Algorithm SHA256
 ```
 
 Compare the hash with the matching `.sha256` file on the release page. If they differ, don't run the installer.
 
-For updates, open **Settings → About → Check for updates**. Deck verifies its own update signature. See [Security](SECURITY.md) for how Deck handles elevated access and how to report a vulnerability.
+For updates, open **Settings → Updates → Check for updates**. In 6.1 and earlier, look under **Settings → About**. Deck verifies its own update signature. See [Security](SECURITY.md) for how Deck handles elevated access and how to report a vulnerability.
 
 </details>
 

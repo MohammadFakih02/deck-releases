@@ -7,7 +7,7 @@ Deck's own code is under the [MIT licence](LICENSE). It ships or uses the follow
 | PawnIO driver (`PawnIO.sys`, `.inf`, `.cat`), Microsoft-signed | `src-tauri/src/hw/mods/`, installed as a separate kernel service | GPL-2.0 | https://github.com/namazso/PawnIO |
 | PawnIO modules (`LpcIO`, `IntelMSR`, `SmbusI801`, `AMDFamily17`) | `src-tauri/src/hw/mods/` | LGPL-2.1 | https://github.com/namazso/PawnIO.Modules |
 | Fluent UI System Icons (profile icons) | `tools/icons/svg/`, `src-tauri/icons/profiles/` | MIT | https://github.com/microsoft/fluentui-system-icons |
-| SDL 3.4.16 (`SDL3.dll`, official x64 build, gzipped) | `src-tauri/vendor/sdl3/`, embedded in `Deck.exe` and written next to it on first use | zlib | https://github.com/libsdl-org/SDL |
+| SDL 3.4.22 (`SDL3.dll`, official x64 build, gzipped) | `src-tauri/vendor/sdl3/`, embedded in `Deck.exe` and written next to it on first use | zlib | https://github.com/libsdl-org/SDL |
 | Sora (display font) | `ui/fonts/Sora-var.woff2`; licence in `ui/fonts/OFL-Sora.txt` | SIL OFL-1.1 | https://github.com/sora-xor/sora-font |
 | Manrope (text font) | `ui/fonts/Manrope-var.woff2`; licence in `ui/fonts/OFL-Manrope.txt` | SIL OFL-1.1 | https://github.com/googlefonts/manrope |
 | Chakra Petch (WOFF2 and decoded TTF number face) | `ui/fonts/`, embedded in native battery art; licence in `ui/fonts/OFL-ChakraPetch.txt` | SIL OFL-1.1 | https://github.com/m4rc1e/Chakra-Petch |
@@ -25,6 +25,9 @@ Deck's own code is under the [MIT licence](LICENSE). It ships or uses the follow
 | nnnoiseless (Rust port of RNNoise, noise suppression) | linked into `Deck.exe`; notice below | BSD-3-Clause | https://github.com/jneem/nnnoiseless |
 | rtrb (audio ring buffers) | linked into `Deck.exe` | MIT / Apache-2.0 | https://github.com/mgeier/rtrb |
 | Symphonia (audio decoding, the `symphonia-*` crates) | unmodified crates used as a library, linked into `Deck.exe` | MPL-2.0 | https://github.com/pdeljanov/Symphonia |
+| [LAME](https://lame.sourceforge.net/) via @breezystack/lamejs 1.2.7 | unmodified JavaScript module for MP3 export | [LGPL-3.0](https://www.gnu.org/licenses/lgpl-3.0.html) | [Source and build files](https://github.com/gideonstele/lamejs/tree/1fb0ef5fa177413107e2e107d054a9b994e3f79c) |
+| Mediabunny 1.66.8, Vanilagy and contributors | unmodified JavaScript module for camera video | [MPL-2.0](https://mozilla.org/MPL/2.0/) | [Source and build files](https://github.com/Vanilagy/mediabunny/tree/4a470008c6ec73c0ae614d7446e84374f78770ac) |
+| FFmpeg 9.0.2 by the FFmpeg developers | optional standalone export encoder downloaded directly from [Gyan's builds](https://github.com/GyanD/codexffmpeg/releases/tag/9.0.2), separate from the installer | GPL-3.0-or-later | [FFmpeg source](https://github.com/FFmpeg/FFmpeg/tree/n9.0.2) |
 | `cssparser`, `cssparser-macros`, `selectors`, `dtoa-short` (Tauri's HTML handling) and `option-ext` (folder lookup) | unmodified crates from `src-tauri/Cargo.lock`, linked into `Deck.exe` | MPL-2.0 | https://github.com/servo/rust-cssparser, https://github.com/servo/stylo, https://github.com/upsuper/dtoa-short, https://github.com/soc/option-ext |
 | `webpki-roots` (Mozilla's list of root certificates, for HTTPS) | unmodified crate, linked into `Deck.exe` | CDLA-Permissive-2.0 | https://github.com/rustls/webpki-roots |
 | crossbeam-channel (audio commands) | linked into `Deck.exe` | MIT / Apache-2.0 | https://github.com/crossbeam-rs/crossbeam |
